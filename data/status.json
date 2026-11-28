@@ -1,67 +1,67 @@
 {
- "generated_at": "2026-11-27T19:27:12+00:00",
+ "generated_at": "2026-11-28T17:33:38+00:00",
  "counts": {
-  "movies": 217,
+  "movies": 213,
   "venues": 26,
-  "showtimes": 6749
+  "showtimes": 5900
  },
  "sources": [
   {
    "source": "cinemacinema",
    "ok": true,
-   "screenings": 325,
+   "screenings": 284,
    "venues": 3,
-   "seconds": 42.1
+   "seconds": 44.2
   },
   {
    "source": "cinemamoderne",
    "ok": true,
-   "screenings": 36,
+   "screenings": 35,
    "venues": 1,
-   "seconds": 2.3
+   "seconds": 6.2
   },
   {
    "source": "ticketacces",
    "ok": true,
-   "screenings": 37,
+   "screenings": 34,
    "venues": 2,
-   "seconds": 40.6
+   "seconds": 40.1
   },
   {
    "source": "cineplex",
    "ok": true,
-   "screenings": 3793,
+   "screenings": 3308,
    "venues": 11,
-   "seconds": 71.8
+   "seconds": 69.6
   },
   {
    "source": "cinestarz",
    "ok": true,
-   "screenings": 2405,
+   "screenings": 2080,
    "venues": 7,
-   "seconds": 23.6
+   "seconds": 23.1
   },
   {
    "source": "guzzo",
    "ok": true,
    "screenings": 12,
    "venues": 1,
-   "seconds": 1.8
+   "seconds": 2.6
   },
   {
    "source": "cinematheque",
    "ok": true,
-   "screenings": 141,
+   "screenings": 147,
    "venues": 1,
-   "seconds": 105.6
+   "seconds": 131.1
   },
   {
    "source": "outremont",
    "ok": false,
    "screenings": 0,
    "venues": 0,
-   "error": "RuntimeError: 3 cinema events listed, none with a start time. Their programme publishes dates only, and the start times are held in a Tuxedo box office with no publicly readable source (Firebase RTDB denies every path even to an anonymous session; Firestore is disabled; no sitemap or feed).",
-   "seconds": 4.7
+   "error": "RuntimeError: programme unreachable: GET https://theatreoutremont.ca/programmation/ failed after 2 tries: <urlopen error timed out>",
+   "seconds": 163.8
   }
  ]
 }
