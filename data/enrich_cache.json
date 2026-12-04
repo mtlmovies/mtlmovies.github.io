@@ -188,12 +188,12 @@
  },
  "affreuxsalesmechants:1976": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/gi/ze/4f/ro/WocCSXqOw4AjzfVswB9YPGQsyO-1200-1200-675-675-crop-000000.jpg?v=47b5755080",
-  "enriched_at": "2026-11-13",
+  "enriched_at": "2026-12-04",
   "i18n_v": 1,
   "imdb_id": "tt0074252",
   "letterboxd_rating": 3.85,
   "letterboxd_url": "https://letterboxd.com/film/ugly-dirty-and-bad/",
-  "letterboxd_votes": 10393,
+  "letterboxd_votes": 10535,
   "tmdb_id": "19413",
   "wikidata_id": "Q535295",
   "year": 1976
@@ -479,6 +479,18 @@
  },
  "ange:1968": {
   "enriched_at": "2026-10-24"
+ },
+ "angebleu:1930": {
+  "backdrop": "https://a.ltrbxd.com/resized/sm/upload/sa/r8/6b/c9/theblueangel-1200-1200-675-675-crop-000000.jpg?v=084f66f48e",
+  "enriched_at": "2026-12-04",
+  "i18n_v": 1,
+  "imdb_id": "tt0020697",
+  "letterboxd_rating": 3.79,
+  "letterboxd_url": "https://letterboxd.com/film/the-blue-angel/",
+  "letterboxd_votes": 26288,
+  "tmdb_id": "228",
+  "wikidata_id": "Q158047",
+  "year": 1930
  },
  "animazemontrealinternationalanimationfestival": {
   "enriched_at": "2026-09-19"
@@ -1049,12 +1061,12 @@
  },
  "batmanreturns:1992": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/tu/w9/6z/r2/batman-returns-1200-1200-675-675-crop-000000.jpg?v=1364777873",
-  "enriched_at": "2026-11-13",
+  "enriched_at": "2026-12-04",
   "i18n_v": 1,
   "imdb_id": "tt0103776",
   "letterboxd_rating": 3.6,
   "letterboxd_url": "https://letterboxd.com/film/batman-returns/",
-  "letterboxd_votes": 552946,
+  "letterboxd_votes": 558007,
   "tmdb_id": "364",
   "wikidata_id": "Q189054",
   "year": 1992
@@ -2703,12 +2715,12 @@
  },
  "doll:1919": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/me/yo/ae/yg/doll-1200-1200-675-675-crop-000000.jpg?v=4707b066cb",
-  "enriched_at": "2026-11-13",
+  "enriched_at": "2026-12-04",
   "i18n_v": 1,
   "imdb_id": "tt0010600",
   "letterboxd_rating": 3.87,
   "letterboxd_url": "https://letterboxd.com/film/the-doll/",
-  "letterboxd_votes": 6230,
+  "letterboxd_votes": 6310,
   "tmdb_id": "48256",
   "wikidata_id": "Q151596",
   "year": 1919
@@ -3190,6 +3202,9 @@
  },
  "festivalnouveaucinema": {
   "enriched_at": "2026-10-14"
+ },
+ "festivalpleinecransoireedouverture": {
+  "enriched_at": "2026-12-04"
  },
  "festivalsatellitesprogram1:2026": {
   "enriched_at": "2026-09-24"
@@ -4159,6 +4174,9 @@
  "henryportraitserialkiller:1984": {
   "enriched_at": "2026-10-29"
  },
+ "her:2013": {
+  "enriched_at": "2026-12-04"
+ },
  "heritiers": {
   "enriched_at": "2026-11-01"
  },
@@ -4280,12 +4298,12 @@
  },
  "histoirejouets:1995": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/sf/gx/1q/o3/toy-story-90-1200-1200-675-675-crop-000000.jpg?v=ba6542b063",
-  "enriched_at": "2026-11-13",
+  "enriched_at": "2026-12-04",
   "i18n_v": 1,
   "imdb_id": "tt0114709",
   "letterboxd_rating": 4.11,
   "letterboxd_url": "https://letterboxd.com/film/toy-story/",
-  "letterboxd_votes": 2834255,
+  "letterboxd_votes": 2862154,
   "tmdb_id": "862",
   "wikidata_id": "Q171048",
   "year": 1995
@@ -4320,12 +4338,12 @@
  },
  "historyconcrete": {
   "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/4/6/4/8/3/5/tmdb/2QWJHuCeYyFvDRY5CGJ4nlmaqYn-1200-1200-675-675-crop-000000.jpg?v=e4602d7104",
-  "enriched_at": "2026-11-13",
+  "enriched_at": "2026-12-04",
   "i18n_v": 1,
   "imdb_id": "tt39150234",
-  "letterboxd_rating": 3.9,
+  "letterboxd_rating": 3.88,
   "letterboxd_url": "https://letterboxd.com/film/the-history-of-concrete/",
-  "letterboxd_votes": 62373,
+  "letterboxd_votes": 75068,
   "tmdb_id": "1596296",
   "wikidata_id": "Q137380446",
   "year": 2026
@@ -5124,12 +5142,12 @@
  },
  "jimqueen": {
   "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/9/5/7/3/8/0/tmdb/vQw05sfFEVCVpysDAU5C8NU1gMO-1200-1200-675-675-crop-000000.jpg?v=2d4514f5c0",
-  "enriched_at": "2026-11-10",
+  "enriched_at": "2026-12-04",
   "i18n_v": 1,
   "imdb_id": "tt36955518",
-  "letterboxd_rating": 3.98,
+  "letterboxd_rating": 3.96,
   "letterboxd_url": "https://letterboxd.com/film/jim-queen/",
-  "letterboxd_votes": 58001,
+  "letterboxd_votes": 63779,
   "tmdb_id": "1061798",
   "wikidata_id": "Q139159596",
   "year": 2026
@@ -5973,22 +5991,22 @@
  },
  "marcheombre:1984": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/0/0/8/7/10087-marche-a-l-ombre-0-230-0-345-crop.jpg?v=95be042a8f",
-  "enriched_at": "2026-11-13",
+  "enriched_at": "2026-12-04",
   "i18n_v": 1,
   "imdb_id": "tt0087681",
   "letterboxd_rating": 3.39,
   "letterboxd_url": "https://letterboxd.com/film/marche-a-lombre/",
-  "letterboxd_votes": 4555,
+  "letterboxd_votes": 4662,
   "tmdb_id": "55976",
   "wikidata_id": "Q3289739",
   "year": 1984
  },
  "marchschild:1958": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/0n/dm/7a/jp/8IfcHYpzneevmUv1VhwQ7FWGDV0-1200-1200-675-675-crop-000000.jpg?v=a5558f1b1f",
-  "enriched_at": "2026-11-13",
+  "enriched_at": "2026-12-04",
   "i18n_v": 1,
   "imdb_id": "tt0050753",
-  "letterboxd_rating": 3.39,
+  "letterboxd_rating": 3.4,
   "letterboxd_url": "https://letterboxd.com/film/marchs-child/",
   "letterboxd_votes": 210,
   "tmdb_id": "296186",
@@ -6532,6 +6550,18 @@
  },
  "nausicaavalleywind:1984": {
   "enriched_at": "2026-12-03"
+ },
+ "naza": {
+  "backdrop": "https://a.ltrbxd.com/resized/sm/upload/4g/94/d6/gn/qkuEfYYOZTW6ymbZMeyJeYQaMd7-1200-1200-675-675-crop-000000.jpg?v=48df2c0386",
+  "enriched_at": "2026-12-04",
+  "i18n_v": 1,
+  "imdb_id": "tt44766123",
+  "letterboxd_rating": 4.54,
+  "letterboxd_url": "https://letterboxd.com/film/naza/",
+  "letterboxd_votes": 66597,
+  "tmdb_id": "1755291",
+  "wikidata_id": "Q141168534",
+  "year": 2026
  },
  "naza:2026": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/4g/94/d6/gn/qkuEfYYOZTW6ymbZMeyJeYQaMd7-1200-1200-675-675-crop-000000.jpg?v=48df2c0386",
@@ -7692,7 +7722,7 @@
  },
  "prisonsansbarreaux:1938": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/2/4/3/2/6/7/243267-prison-without-bars-0-230-0-345-crop.jpg?v=5c7d7c9ed1",
-  "enriched_at": "2026-11-13",
+  "enriched_at": "2026-12-04",
   "i18n_v": 1,
   "imdb_id": "tt0160699",
   "letterboxd_url": "https://letterboxd.com/film/prison-without-bars/",
@@ -8149,12 +8179,12 @@
  },
  "rocky:1976": {
   "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/5/1/0/9/0/tmdb/kK9v1wclQxug6ZUJucD4DTaHgVF-1200-1200-675-675-crop-000000.jpg?v=5cdbe54164",
-  "enriched_at": "2026-11-13",
+  "enriched_at": "2026-12-04",
   "i18n_v": 1,
   "imdb_id": "tt0075148",
   "letterboxd_rating": 4.12,
   "letterboxd_url": "https://letterboxd.com/film/rocky/",
-  "letterboxd_votes": 1146977,
+  "letterboxd_votes": 1189430,
   "tmdb_id": "1366",
   "wikidata_id": "Q188652",
   "year": 1976
@@ -8214,12 +8244,12 @@
  },
  "rose:2020": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/6/5/5/4/1/4/655414-the-rose-family-0-230-0-345-crop.jpg?v=a2674d7c4b",
-  "enriched_at": "2026-11-13",
+  "enriched_at": "2026-12-04",
   "i18n_v": 1,
   "imdb_id": "tt12854806",
   "letterboxd_rating": 3.66,
   "letterboxd_url": "https://letterboxd.com/film/les-rose/",
-  "letterboxd_votes": 814,
+  "letterboxd_votes": 817,
   "tmdb_id": "733123",
   "wikidata_id": "Q101245378",
   "year": 2020
@@ -9137,15 +9167,27 @@
  },
  "tenuesoiree:1986": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/ay/rp/mh/te/rnHv3HFEKMttdW9IMxkeYoBUBwC-1200-1200-675-675-crop-000000.jpg?v=e505962b1a",
-  "enriched_at": "2026-11-13",
+  "enriched_at": "2026-12-04",
   "i18n_v": 1,
   "imdb_id": "tt0092068",
-  "letterboxd_rating": 3.51,
+  "letterboxd_rating": 3.52,
   "letterboxd_url": "https://letterboxd.com/film/menage/",
-  "letterboxd_votes": 7467,
+  "letterboxd_votes": 7521,
   "tmdb_id": "3934",
   "wikidata_id": "Q318838",
   "year": 1986
+ },
+ "testamentdrmabuse:1933": {
+  "backdrop": "https://a.ltrbxd.com/resized/sm/upload/et/7n/9i/el/testament-1200-1200-675-675-crop-000000.jpg?v=3c53eb1848",
+  "enriched_at": "2026-12-04",
+  "i18n_v": 1,
+  "imdb_id": "tt0023563",
+  "letterboxd_rating": 4.03,
+  "letterboxd_url": "https://letterboxd.com/film/the-testament-of-dr-mabuse/",
+  "letterboxd_votes": 20854,
+  "tmdb_id": "12206",
+  "wikidata_id": "Q701551",
+  "year": 1933
  },
  "theaterthought:2022": {
   "enriched_at": "2026-12-02"

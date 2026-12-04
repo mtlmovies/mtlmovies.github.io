@@ -1,67 +1,67 @@
 {
- "generated_at": "2026-12-03T12:24:44+00:00",
+ "generated_at": "2026-12-04T17:50:23+00:00",
  "counts": {
-  "movies": 227,
+  "movies": 212,
   "venues": 26,
-  "showtimes": 7193
+  "showtimes": 6612
  },
  "sources": [
   {
    "source": "cinemacinema",
    "ok": true,
-   "screenings": 353,
+   "screenings": 317,
    "venues": 3,
-   "seconds": 43.4
+   "seconds": 44.4
   },
   {
    "source": "cinemamoderne",
    "ok": true,
-   "screenings": 44,
+   "screenings": 41,
    "venues": 1,
-   "seconds": 2.0
+   "seconds": 1.8
   },
   {
    "source": "ticketacces",
    "ok": true,
-   "screenings": 41,
+   "screenings": 37,
    "venues": 2,
-   "seconds": 43.7
+   "seconds": 45.0
   },
   {
    "source": "cineplex",
    "ok": true,
-   "screenings": 4155,
+   "screenings": 3654,
    "venues": 11,
-   "seconds": 66.5
+   "seconds": 67.1
   },
   {
    "source": "cinestarz",
    "ok": true,
-   "screenings": 2412,
+   "screenings": 2404,
    "venues": 7,
-   "seconds": 24.2
+   "seconds": 28.7
   },
   {
    "source": "guzzo",
    "ok": true,
-   "screenings": 12,
+   "screenings": 0,
    "venues": 1,
-   "seconds": 2.9
+   "seconds": 2.7
   },
   {
    "source": "cinematheque",
    "ok": true,
-   "screenings": 176,
+   "screenings": 159,
    "venues": 1,
-   "seconds": 117.4
+   "seconds": 108.4
   },
   {
    "source": "outremont",
    "ok": false,
    "screenings": 0,
    "venues": 0,
-   "error": "RuntimeError: 3 cinema events listed, none with a start time. Their programme publishes dates only, and the start times are held in a Tuxedo box office with no publicly readable source (Firebase RTDB denies every path even to an anonymous session; Firestore is disabled; no sitemap or feed).",
-   "seconds": 5.2
+   "error": "RuntimeError: 4 cinema events listed, none with a start time. Their programme publishes dates only, and the start times are held in a Tuxedo box office with no publicly readable source (Firebase RTDB denies every path even to an anonymous session; Firestore is disabled; no sitemap or feed).",
+   "seconds": 3.8
   }
  ]
 }
