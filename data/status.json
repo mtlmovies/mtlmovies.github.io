@@ -1,67 +1,67 @@
 {
- "generated_at": "2026-12-04T18:51:24+00:00",
+ "generated_at": "2026-12-05T17:52:51+00:00",
  "counts": {
-  "movies": 212,
+  "movies": 216,
   "venues": 26,
-  "showtimes": 6543
+  "showtimes": 5678
  },
  "sources": [
   {
    "source": "cinemacinema",
    "ok": true,
-   "screenings": 317,
+   "screenings": 279,
    "venues": 3,
-   "seconds": 42.5
+   "seconds": 61.8
   },
   {
    "source": "cinemamoderne",
    "ok": true,
    "screenings": 41,
    "venues": 1,
-   "seconds": 1.7
+   "seconds": 1.1
   },
   {
    "source": "ticketacces",
    "ok": true,
-   "screenings": 37,
+   "screenings": 46,
    "venues": 2,
-   "seconds": 43.7
+   "seconds": 17.6
   },
   {
    "source": "cineplex",
    "ok": true,
-   "screenings": 3586,
+   "screenings": 3074,
    "venues": 11,
-   "seconds": 64.4
+   "seconds": 47.0
   },
   {
    "source": "cinestarz",
    "ok": true,
-   "screenings": 2403,
+   "screenings": 2076,
    "venues": 7,
-   "seconds": 27.6
+   "seconds": 24.6
   },
   {
    "source": "guzzo",
    "ok": true,
    "screenings": 0,
    "venues": 1,
-   "seconds": 5.7
+   "seconds": 4.3
   },
   {
    "source": "cinematheque",
    "ok": true,
-   "screenings": 159,
+   "screenings": 162,
    "venues": 1,
-   "seconds": 100.6
+   "seconds": 100.5
   },
   {
    "source": "outremont",
    "ok": false,
    "screenings": 0,
    "venues": 0,
-   "error": "RuntimeError: 4 cinema events listed, none with a start time. Their programme publishes dates only, and the start times are held in a Tuxedo box office with no publicly readable source (Firebase RTDB denies every path even to an anonymous session; Firestore is disabled; no sitemap or feed).",
-   "seconds": 3.7
+   "error": "RuntimeError: 5 cinema events listed, none with a start time. Their programme publishes dates only, and the start times are held in a Tuxedo box office with no publicly readable source (Firebase RTDB denies every path even to an anonymous session; Firestore is disabled; no sitemap or feed).",
+   "seconds": 3.1
   }
  ]
 }
