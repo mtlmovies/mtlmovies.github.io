@@ -2419,6 +2419,9 @@
  "control:2026": {
   "enriched_at": "2026-12-06"
  },
+ "corset": {
+  "enriched_at": "2026-12-07"
+ },
  "cosifantutte": {
   "enriched_at": "2026-10-03"
  },
@@ -3123,6 +3126,18 @@
  "exerciceetat": {
   "enriched_at": "2026-12-05"
  },
+ "exerciceetat:2011": {
+  "backdrop": "https://a.ltrbxd.com/resized/film-poster/7/9/0/6/3/79063-the-minister-0-230-0-345-crop.jpg?v=860eb5b6b5",
+  "enriched_at": "2026-12-07",
+  "i18n_v": 1,
+  "imdb_id": "tt1781843",
+  "letterboxd_rating": 3.45,
+  "letterboxd_url": "https://letterboxd.com/film/the-minister/",
+  "letterboxd_votes": 3695,
+  "tmdb_id": "95448",
+  "wikidata_id": "Q3006902",
+  "year": 2011
+ },
  "eyesghana:2026": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/4/0/0/4/2/4/1400424-the-eyes-of-ghana-0-230-0-345-crop.jpg?v=f21e09b3a9",
   "enriched_at": "2026-10-20",
@@ -3280,6 +3295,16 @@
  },
  "festivefunwithpeppacinemaexperience": {
   "enriched_at": "2026-11-26"
+ },
+ "feuauloin": {
+  "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/4/8/9/5/2/0/1489520-a-fire-there-0-230-0-345-crop.jpg?v=b146a11a56",
+  "enriched_at": "2026-12-07",
+  "i18n_v": 1,
+  "imdb_id": "tt41111961",
+  "letterboxd_url": "https://letterboxd.com/film/a-fire-there/",
+  "tmdb_id": "1620971",
+  "wikidata_id": "Q138795776",
+  "year": 2026
  },
  "fforfake": {
   "enriched_at": "2026-12-06"
@@ -3603,6 +3628,18 @@
   "wikidata_id": "Q13459982",
   "year": 1968
  },
+ "furthermisadventurescliffbooth": {
+  "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/3/3/4/3/3/9/tmdb/qqPspJFy0XrEoVTKZdp0Em7kej6-1200-1200-675-675-crop-000000.jpg?v=1ccb2cda8c",
+  "enriched_at": "2026-12-07",
+  "i18n_v": 1,
+  "imdb_id": "tt36408401",
+  "letterboxd_rating": 3.64,
+  "letterboxd_url": "https://letterboxd.com/film/the-further-mis-adventures-of-cliff-booth/",
+  "letterboxd_votes": 67249,
+  "tmdb_id": "1457866",
+  "wikidata_id": "Q134236545",
+  "year": 2026
+ },
  "furthermisadventurescliffboothexperience": {
   "enriched_at": "2026-12-05"
  },
@@ -3654,12 +3691,12 @@
  },
  "gandahar:1987": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/xt/oe/nl/u0/gandahar-1200-1200-675-675-crop-000000.jpg?v=c3c0129a35",
-  "enriched_at": "2026-11-02",
+  "enriched_at": "2026-12-07",
   "i18n_v": 1,
   "imdb_id": "tt0095525",
   "letterboxd_rating": 3.52,
   "letterboxd_url": "https://letterboxd.com/film/gandahar/",
-  "letterboxd_votes": 13921,
+  "letterboxd_votes": 14396,
   "tmdb_id": "22500",
   "wikidata_id": "Q944102",
   "year": 1988
@@ -10358,6 +10395,12 @@
  },
  "yuriice10th": {
   "enriched_at": "2026-10-19"
+ },
+ "zeroad": {
+  "enriched_at": "2026-12-07"
+ },
+ "zeroadbirthchrist": {
+  "enriched_at": "2026-12-07"
  },
  "zerod": {
   "enriched_at": "2026-12-06"
