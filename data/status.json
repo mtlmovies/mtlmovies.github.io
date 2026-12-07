@@ -1,59 +1,59 @@
 {
- "generated_at": "2026-12-06T18:41:46+00:00",
+ "generated_at": "2026-12-07T22:39:18+00:00",
  "counts": {
-  "movies": 184,
+  "movies": 204,
   "venues": 26,
-  "showtimes": 2885
+  "showtimes": 3716
  },
  "sources": [
   {
    "source": "cinemacinema",
    "ok": true,
-   "screenings": 236,
+   "screenings": 462,
    "venues": 3,
-   "seconds": 42.7
+   "seconds": 256.6
   },
   {
    "source": "cinemamoderne",
    "ok": true,
    "screenings": 36,
    "venues": 1,
-   "seconds": 1.2
+   "seconds": 5.9
   },
   {
    "source": "ticketacces",
    "ok": true,
-   "screenings": 40,
+   "screenings": 35,
    "venues": 2,
    "seconds": 17.9
   },
   {
    "source": "cineplex",
    "ok": true,
-   "screenings": 2428,
+   "screenings": 1769,
    "venues": 11,
-   "seconds": 46.7
+   "seconds": 43.4
   },
   {
    "source": "cinestarz",
    "ok": true,
-   "screenings": 0,
+   "screenings": 1291,
    "venues": 7,
-   "seconds": 223.7
+   "seconds": 22.7
   },
   {
    "source": "guzzo",
    "ok": true,
    "screenings": 0,
    "venues": 1,
-   "seconds": 1.9
+   "seconds": 1.3
   },
   {
    "source": "cinematheque",
    "ok": true,
-   "screenings": 145,
+   "screenings": 123,
    "venues": 1,
-   "seconds": 103.6
+   "seconds": 88.9
   },
   {
    "source": "outremont",

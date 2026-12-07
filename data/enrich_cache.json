@@ -301,6 +301,9 @@
   "wikidata_id": "Q140673920",
   "year": 2026
  },
+ "allumezmoteursstartyourengines:2026": {
+  "enriched_at": "2026-12-07"
+ },
  "alteredstates:1980": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/jn/hd/l1/hj/altered-states-1200-1200-675-675-crop-000000.jpg?v=ae3f3ebbf4",
   "enriched_at": "2026-10-26",
@@ -634,6 +637,9 @@
  "archipelsamybenammar": {
   "enriched_at": "2026-12-05"
  },
+ "artsparoleartsspeech:2026": {
+  "enriched_at": "2026-12-07"
+ },
  "aryans": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/9/0/6/0/1/190601-the-aryans-0-230-0-345-crop.jpg?v=9e3cbf15ff",
   "enriched_at": "2026-09-09",
@@ -757,12 +763,12 @@
  },
  "autofiction:2026": {
   "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/9/8/1/4/3/7/tmdb/5BEVBLecjLWzZtfA920waEsHF6o-1200-1200-675-675-crop-000000.jpg?v=640a8c814d",
-  "enriched_at": "2026-11-16",
+  "enriched_at": "2026-12-07",
   "i18n_v": 1,
   "imdb_id": "tt28088049",
-  "letterboxd_rating": 3.15,
+  "letterboxd_rating": 3.14,
   "letterboxd_url": "https://letterboxd.com/film/bitter-christmas/",
-  "letterboxd_votes": 67934,
+  "letterboxd_votes": 73382,
   "tmdb_id": "1088548",
   "wikidata_id": "Q134839394",
   "year": 2026
@@ -817,12 +823,12 @@
  },
  "azurasmar:2006": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/39/f7/ad/hh/asur-1200-1200-675-675-crop-000000.jpg?v=3deb4c9ad2",
-  "enriched_at": "2026-11-16",
+  "enriched_at": "2026-12-07",
   "i18n_v": 1,
   "imdb_id": "tt0439123",
   "letterboxd_rating": 4.22,
   "letterboxd_url": "https://letterboxd.com/film/azur-asmar-the-princes-quest/",
-  "letterboxd_votes": 91634,
+  "letterboxd_votes": 93199,
   "tmdb_id": "19026",
   "wikidata_id": "Q2627763",
   "year": 2006
@@ -2701,6 +2707,9 @@
  "discomalayalam": {
   "enriched_at": "2026-11-06"
  },
+ "disparitionpaysagevanishinglandscapes": {
+  "enriched_at": "2026-12-07"
+ },
  "divewonderland": {
   "enriched_at": "2026-11-16"
  },
@@ -2960,6 +2969,9 @@
   "title_fr": "Élégant",
   "tmdb_id": "1307813",
   "year": 2009
+ },
+ "elf": {
+  "enriched_at": "2026-12-07"
  },
  "elsinore": {
   "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/4/6/7/5/9/6/tmdb/6pMg3GaEamYdBvsuJfHPc12KXAz-1200-1200-675-675-crop-000000.jpg?v=b90eb6c108",
@@ -3234,7 +3246,7 @@
   "enriched_at": "2026-10-14"
  },
  "festivalpleinecransoireedouverture": {
-  "enriched_at": "2026-12-04"
+  "enriched_at": "2026-12-07"
  },
  "festivalsatellitesprogram1:2026": {
   "enriched_at": "2026-09-24"
@@ -3540,6 +3552,9 @@
  },
  "framptonsondouble:1971": {
   "enriched_at": "2026-12-05"
+ },
+ "franchirseuilthroughthreshold": {
+  "enriched_at": "2026-12-07"
  },
  "francoise:2026": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/3/6/0/3/7/6/1360376-francoise-2026-0-230-0-345-crop.jpg?v=977cb6f189",
@@ -4046,6 +4061,18 @@
  "haiwaanhinengsub": {
   "enriched_at": "2026-09-09"
  },
+ "hantee": {
+  "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/0/3/9/6/9/6/1039696-hantee-0-230-0-345-crop.jpg?v=291e5e88b8",
+  "enriched_at": "2026-12-07",
+  "i18n_v": 1,
+  "imdb_id": "tt40202639",
+  "letterboxd_rating": 3.3,
+  "letterboxd_url": "https://letterboxd.com/film/haunted-2026-1/",
+  "letterboxd_votes": 646,
+  "tmdb_id": "1153642",
+  "wikidata_id": "Q140435994",
+  "year": 2026
+ },
  "hantee:2026": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/0/3/9/6/9/6/1039696-hantee-0-230-0-345-crop.jpg?v=291e5e88b8",
   "enriched_at": "2026-11-16",
@@ -4208,7 +4235,7 @@
   "enriched_at": "2026-10-29"
  },
  "her:2013": {
-  "enriched_at": "2026-12-04"
+  "enriched_at": "2026-12-07"
  },
  "heritiers": {
   "enriched_at": "2026-11-01"
@@ -4586,6 +4613,9 @@
  },
  "ilpaesevillage": {
   "enriched_at": "2026-12-05"
+ },
+ "ima": {
+  "enriched_at": "2026-12-07"
  },
  "imgamemalayalam": {
   "enriched_at": "2026-09-15"
@@ -5245,6 +5275,18 @@
   "wikidata_id": "Q1170439",
   "year": 1976
  },
+ "journaldfemmechambre:2026": {
+  "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/3/4/9/9/2/4/tmdb/m1kCODE9BjIxN7xnP3qVJp9Yceu-1200-1200-675-675-crop-000000.jpg?v=239bf18fda",
+  "enriched_at": "2026-12-07",
+  "i18n_v": 1,
+  "imdb_id": "tt38785098",
+  "letterboxd_rating": 3.69,
+  "letterboxd_url": "https://letterboxd.com/film/the-diary-of-a-chambermaid-2026/",
+  "letterboxd_votes": 5615,
+  "tmdb_id": "1472813",
+  "wikidata_id": "Q139377859",
+  "year": 2026
+ },
  "journalpilarenamazonie:2026": {
   "enriched_at": "2026-12-03"
  },
@@ -5526,6 +5568,9 @@
   "tmdb_id": "13597",
   "year": 1986
  },
+ "laccygnes": {
+  "enriched_at": "2026-12-07"
+ },
  "ladiesgentlemenbrianmulroney:2026": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/5/9/3/9/0/7/1593907-ladies-and-gentlemen-brian-mulroney-0-230-0-345-crop.jpg?v=3a4ebaf2a5",
   "enriched_at": "2026-11-20",
@@ -5730,6 +5775,18 @@
  },
  "libreschoisir:2025": {
   "enriched_at": "2026-11-16"
+ },
+ "lifejorgeluisborges:2026": {
+  "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/6/0/2/6/2/5/tmdb/njAKIRAbuteJmFR4Spi4eZreIpF-1200-1200-675-675-crop-000000.jpg?v=f46c18ad7f",
+  "enriched_at": "2026-12-07",
+  "i18n_v": 1,
+  "imdb_id": "tt43704443",
+  "letterboxd_rating": 3.98,
+  "letterboxd_url": "https://letterboxd.com/film/life-of-jorge-luis-borges/",
+  "letterboxd_votes": 1193,
+  "tmdb_id": "1736494",
+  "wikidata_id": "Q142345216",
+  "year": null
  },
  "linkinparkunshatter": {
   "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/2/7/3/6/4/6/tmdb/uL1HCc4wmcFcSr1zS3kXX3CNUeE-1200-1200-675-675-crop-000000.jpg?v=8f7f97868b",
@@ -6952,6 +7009,9 @@
   "wikidata_id": "Q132063588",
   "year": 2026
  },
+ "ombiliclimbeslimbo:2026": {
+  "enriched_at": "2026-12-07"
+ },
  "omchapter1udhirambloodwood": {
   "enriched_at": "2026-11-30"
  },
@@ -7219,6 +7279,9 @@
   "wikidata_id": "Q3365578",
   "year": 1976
  },
+ "partagesensiblepartitionperceptible:2026": {
+  "enriched_at": "2026-12-07"
+ },
  "parthasard": {
   "enriched_at": "2026-10-04"
  },
@@ -7300,7 +7363,7 @@
   "enriched_at": "2026-12-05"
  },
  "patrie:2026": {
-  "enriched_at": "2026-12-02"
+  "enriched_at": "2026-12-07"
  },
  "paulinejulienfemmepays:2026": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/1/1/5/4/6/9/1115469-pauline-2026-2-0-230-0-345-crop.jpg?v=7765e04726",
@@ -8021,12 +8084,12 @@
  },
  "rayonsombres:2026": {
   "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/1/9/8/9/2/1/tmdb/oGHaLeS3zObArChVHMnFvlAT5Gq-1200-1200-675-675-crop-000000.jpg?v=bd72bf5108",
-  "enriched_at": "2026-11-16",
+  "enriched_at": "2026-12-07",
   "i18n_v": 1,
   "imdb_id": "tt36187539",
   "letterboxd_rating": 3.68,
   "letterboxd_url": "https://letterboxd.com/film/the-rays-and-shadows/",
-  "letterboxd_votes": 28616,
+  "letterboxd_votes": 29697,
   "tmdb_id": "1318335",
   "wikidata_id": "Q136509831",
   "year": 2026
@@ -8369,6 +8432,9 @@
   "title_fr": "R. Roussil, le cul par terre",
   "tmdb_id": "1455035",
   "year": 2025
+ },
+ "ruinescirculairescircularruins:2026": {
+  "enriched_at": "2026-12-07"
  },
  "runner": {
   "enriched_at": "2026-10-21"
@@ -8945,6 +9011,18 @@
   "wikidata_id": "Q134571223",
   "year": 2025
  },
+ "soudain:2026": {
+  "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/3/5/3/4/0/3/tmdb/rQEfTB65F71Y2yIlAzv3GJ3m7Rz-1200-1200-675-675-crop-000000.jpg?v=5fd7fb8067",
+  "enriched_at": "2026-12-07",
+  "i18n_v": 1,
+  "imdb_id": "tt36834996",
+  "letterboxd_rating": 4.23,
+  "letterboxd_url": "https://letterboxd.com/film/all-of-a-sudden-2026/",
+  "letterboxd_votes": 42904,
+  "tmdb_id": "1476614",
+  "wikidata_id": "Q137946980",
+  "year": 2026
+ },
  "spacejamfamilyfavourites": {
   "enriched_at": "2026-09-26"
  },
@@ -9149,6 +9227,9 @@
   "wikidata_id": "Q546900",
   "year": 1977
  },
+ "swanlakeparisballet": {
+  "enriched_at": "2026-12-07"
+ },
  "symphoniesurbainesnadinegomez:2015": {
   "enriched_at": "2026-10-19"
  },
@@ -9255,12 +9336,12 @@
  },
  "theoreme:1968": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/eq/xc/ne/a5/theorem-1200-1200-675-675-crop-000000.jpg?v=2c059ce054",
-  "enriched_at": "2026-11-16",
+  "enriched_at": "2026-12-07",
   "i18n_v": 1,
   "imdb_id": "tt0063678",
   "letterboxd_rating": 3.9,
   "letterboxd_url": "https://letterboxd.com/film/theorem/",
-  "letterboxd_votes": 62479,
+  "letterboxd_votes": 63243,
   "tmdb_id": "5335",
   "wikidata_id": "Q914157",
   "year": 1968
@@ -10100,6 +10181,18 @@
   "tmdb_id": "1416893",
   "wikidata_id": "Q131840241",
   "year": 2025
+ },
+ "whichanniegivesitthoseones:1989": {
+  "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/3/0/0/7/5/1/tmdb/wAGZuwqS8NVMVaW6fz3PB5TJjv2-1200-1200-675-675-crop-000000.jpg?v=4dbd887130",
+  "enriched_at": "2026-12-07",
+  "i18n_v": 1,
+  "imdb_id": "tt0233926",
+  "letterboxd_rating": 3.87,
+  "letterboxd_url": "https://letterboxd.com/film/in-which-annie-gives-it-those-ones/",
+  "letterboxd_votes": 2442,
+  "tmdb_id": "364875",
+  "wikidata_id": "Q10969641",
+  "year": 1989
  },
  "wicker": {
   "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/0/8/0/8/9/2/tmdb/95FAaZea15Kjz4TVcCraWhMXt9H-1200-1200-675-675-crop-000000.jpg?v=3471d8c823",
