@@ -274,10 +274,17 @@
   "enriched_at": "2026-09-09"
  },
  "aliasrukmini": {
-  "enriched_at": "2026-12-05"
+  "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/5/8/1/3/0/4/1581304-alias-rukmini-0-230-0-345-crop.jpg?v=9bc8c50a52",
+  "enriched_at": "2026-12-08",
+  "i18n_v": 1,
+  "imdb_id": "tt43731538",
+  "letterboxd_url": "https://letterboxd.com/film/alias-rukmini/",
+  "tmdb_id": "1713050",
+  "wikidata_id": "Q142323637",
+  "year": null
  },
  "alice:1988": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "alicedoesntlivehereanymore:1974": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/tl/mq/xv/58/alice-doesnt-live-here-anymore-1200-1200-675-675-crop-000000.jpg?v=0d8a3b0262",
@@ -303,6 +310,9 @@
  },
  "allumezmoteursstartyourengines:2026": {
   "enriched_at": "2026-12-07"
+ },
+ "allumezmoteursstartyourengines:2027": {
+  "enriched_at": "2026-12-08"
  },
  "alteredstates:1980": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/jn/hd/l1/hj/altered-states-1200-1200-675-675-crop-000000.jpg?v=ae3f3ebbf4",
@@ -443,7 +453,7 @@
   "enriched_at": "2026-10-26"
  },
  "andrerieus2026christmasconcertletitsnow": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "andrerieus2026summerconcertvivamaastricht": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/5/6/4/1/8/2/1564182-andre-rieus-2026-summer-concert-viva-maastricht-0-230-0-345-crop.jpg?v=e0c7c1bf86",
@@ -635,7 +645,10 @@
   "enriched_at": "2026-10-15"
  },
  "archipelsamybenammar": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
+ },
+ "artsparoleartspeech:2026": {
+  "enriched_at": "2026-12-08"
  },
  "artsparoleartsspeech:2026": {
   "enriched_at": "2026-12-07"
@@ -791,6 +804,19 @@
  "avdanemarkileferoe": {
   "enriched_at": "2026-11-22"
  },
+ "avengersdocteurdoom": {
+  "enriched_at": "2026-12-08"
+ },
+ "avengersdoomsday": {
+  "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/9/0/3/8/8/9/tmdb/s4v0UX1anfXm0UvloLsTTJ4v222-1200-1200-675-675-crop-000000.jpg?v=3f880419e1",
+  "enriched_at": "2026-12-08",
+  "i18n_v": 1,
+  "imdb_id": "tt21357150",
+  "letterboxd_url": "https://letterboxd.com/film/avengers-doomsday/",
+  "tmdb_id": "1003596",
+  "wikidata_id": "Q113244839",
+  "year": 2026
+ },
  "avengersendgame": {
   "enriched_at": "2026-10-21"
  },
@@ -804,7 +830,7 @@
   "enriched_at": "2026-11-16"
  },
  "aventurespinocchio:1972": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "avginochouinardauxilesguadeloupe": {
   "enriched_at": "2026-11-10"
@@ -1038,7 +1064,7 @@
   "year": 1989
  },
  "bataillegaulleliberte": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "bataillegaulleliberte:2026": {
   "enriched_at": "2026-11-17"
@@ -1769,13 +1795,13 @@
   "year": 2026
  },
  "cameronwinteratcarnegiehall": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "cameronwinteratcarnegiehall:2026": {
   "enriched_at": "2026-11-11"
  },
  "canneslions2026internationalfestivalcreativity:2026": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "carmen": {
   "enriched_at": "2026-11-14"
@@ -1832,16 +1858,7 @@
   "year": 2006
  },
  "cathat": {
-  "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/0/0/7/8/3/3/tmdb/pFLeuwKNJLC9ETW17uBaUwTWxWl-1200-1200-675-675-crop-000000.jpg?v=2a25298fc9",
-  "enriched_at": "2026-11-17",
-  "i18n_v": 1,
-  "imdb_id": "tt2321555",
-  "letterboxd_rating": 3.08,
-  "letterboxd_url": "https://letterboxd.com/film/the-cat-in-the-hat-2026/",
-  "letterboxd_votes": 17359,
-  "tmdb_id": "1117898",
-  "wikidata_id": "Q122932991",
-  "year": 2026
+  "enriched_at": "2026-12-08"
  },
  "cauchemarconseil": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/yu/rn/mh/bc/tJ8JufDYnDCou3TlJEmYT1S0srZ-1200-1200-675-675-crop-000000.jpg?v=99478fdbb7",
@@ -1961,12 +1978,12 @@
  },
  "chatchapeaute": {
   "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/0/0/7/8/3/3/tmdb/pFLeuwKNJLC9ETW17uBaUwTWxWl-1200-1200-675-675-crop-000000.jpg?v=2a25298fc9",
-  "enriched_at": "2026-11-17",
+  "enriched_at": "2026-12-08",
   "i18n_v": 1,
   "imdb_id": "tt2321555",
-  "letterboxd_rating": 3.08,
+  "letterboxd_rating": 3.04,
   "letterboxd_url": "https://letterboxd.com/film/the-cat-in-the-hat-2026/",
-  "letterboxd_votes": 17359,
+  "letterboxd_votes": 26094,
   "tmdb_id": "1117898",
   "wikidata_id": "Q122932991",
   "year": 2026
@@ -2215,7 +2232,7 @@
   "year": 2026
  },
  "clubkidenfantnuit:2026": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "clue:1985": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/mk/mi/1k/v8/clue-1200-1200-675-675-crop-000000.jpg?v=3742386ac7",
@@ -2422,6 +2439,9 @@
  "corset": {
   "enriched_at": "2026-12-07"
  },
+ "corset:2026": {
+  "enriched_at": "2026-12-08"
+ },
  "cosifantutte": {
   "enriched_at": "2026-10-03"
  },
@@ -2502,7 +2522,7 @@
   "year": 1960
  },
  "crunchyrollanimenightssneakpeek": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "cubestaffpicks:1997": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/qh/eo/9w/nr/cube2-1200-1200-675-675-crop-000000.jpg?v=80dd7d28dc",
@@ -2517,7 +2537,7 @@
   "year": 1997
  },
  "danemarkilesferoeroyaumebonheur": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "danielfieryfurnace": {
   "enriched_at": "2026-10-07"
@@ -2710,6 +2730,9 @@
  "discomalayalam": {
   "enriched_at": "2026-11-06"
  },
+ "disparitionpaysagevanishinglandscape": {
+  "enriched_at": "2026-12-08"
+ },
  "disparitionpaysagevanishinglandscapes": {
   "enriched_at": "2026-12-07"
  },
@@ -2867,7 +2890,7 @@
   "enriched_at": "2026-11-02"
  },
  "drummerboyspecialeventpricing": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "dune": {
   "enriched_at": "2026-11-17"
@@ -2888,7 +2911,7 @@
   "enriched_at": "2026-11-13"
  },
  "dunepartthree": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "duneparttwo": {
   "enriched_at": "2026-11-17"
@@ -2897,7 +2920,7 @@
   "enriched_at": "2026-12-06"
  },
  "dunetroisiemepartie:2026": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "eastwestlove": {
   "enriched_at": "2026-10-13"
@@ -2995,7 +3018,7 @@
   "enriched_at": "2026-11-29"
  },
  "emperorsnightingale:1945": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "empirepassion": {
   "enriched_at": "2026-10-18"
@@ -3249,7 +3272,7 @@
   "enriched_at": "2026-11-17"
  },
  "fatherland:2026": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "faust100th:1926": {
   "enriched_at": "2026-10-30"
@@ -3464,7 +3487,7 @@
   "enriched_at": "2026-12-06"
  },
  "flaviagirldetective": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "flaviajeunedetective": {
   "enriched_at": "2026-12-06"
@@ -3570,7 +3593,7 @@
   "year": 1965
  },
  "forgottenisland": {
-  "enriched_at": "2026-11-27"
+  "enriched_at": "2026-12-08"
  },
  "foryourconsiderationquebecshortfilms:2026": {
   "enriched_at": "2026-12-06"
@@ -3641,7 +3664,7 @@
   "year": 2026
  },
  "furthermisadventurescliffboothexperience": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "furyo": {
   "enriched_at": "2026-09-25"
@@ -3681,7 +3704,7 @@
   "year": 1983
  },
  "furyvsjoshua": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "gabrielle:2013": {
   "enriched_at": "2026-11-05"
@@ -3979,7 +4002,19 @@
   "year": 1963
  },
  "guerrefroide": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
+ },
+ "guerretuques": {
+  "backdrop": "https://a.ltrbxd.com/resized/sm/upload/1h/py/bg/66/h7BsTTniQ9UqLhoFuviILYwongH-1200-1200-675-675-crop-000000.jpg?v=5305e1955d",
+  "enriched_at": "2026-12-08",
+  "i18n_v": 1,
+  "imdb_id": "tt0087373",
+  "letterboxd_rating": 3.67,
+  "letterboxd_url": "https://letterboxd.com/film/the-dog-who-stopped-the-war/",
+  "letterboxd_votes": 5183,
+  "tmdb_id": "37168",
+  "wikidata_id": "Q3209691",
+  "year": 1984
  },
  "gueuledargile": {
   "enriched_at": "2026-11-24"
@@ -4054,13 +4089,13 @@
   "year": 2026
  },
  "hadoota": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "hadootaar": {
   "enriched_at": "2026-11-26"
  },
  "hadootaarabic": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "hailmary": {
   "enriched_at": "2026-11-27"
@@ -4338,7 +4373,7 @@
   "year": 2026
  },
  "hersheyspecialeventpricing": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "hexed": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/zy/yh/bf/en/wbxR0gBZKZWlLk1R9mmHkyYbG-1200-1200-675-675-crop-000000.jpg?v=c91085df5b",
@@ -4445,6 +4480,18 @@
   "letterboxd_rating": 3.88,
   "letterboxd_url": "https://letterboxd.com/film/the-history-of-concrete/",
   "letterboxd_votes": 75068,
+  "tmdb_id": "1596296",
+  "wikidata_id": "Q137380446",
+  "year": 2026
+ },
+ "historyconcrete:2026": {
+  "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/4/6/4/8/3/5/tmdb/2QWJHuCeYyFvDRY5CGJ4nlmaqYn-1200-1200-675-675-crop-000000.jpg?v=e4602d7104",
+  "enriched_at": "2026-12-08",
+  "i18n_v": 1,
+  "imdb_id": "tt39150234",
+  "letterboxd_rating": 3.87,
+  "letterboxd_url": "https://letterboxd.com/film/the-history-of-concrete/",
+  "letterboxd_votes": 77468,
   "tmdb_id": "1596296",
   "wikidata_id": "Q137380446",
   "year": 2026
@@ -5161,7 +5208,7 @@
   "enriched_at": "2026-11-25"
  },
  "japonlumieredautomne": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "jardindenfants": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/8c/75/hn/x5/2vmQ4kiRPNqsnWt11qrNeGossWd-1200-1200-675-675-crop-000000.jpg?v=2f9115a80e",
@@ -5195,12 +5242,12 @@
  },
  "jeconnaissaisbien:1965": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/ow/fc/73/f8/i-knew-her-well-1200-1200-675-675-crop-000000.jpg?v=6fd2b09645",
-  "enriched_at": "2026-11-17",
+  "enriched_at": "2026-12-08",
   "i18n_v": 1,
   "imdb_id": "tt0060545",
   "letterboxd_rating": 3.98,
   "letterboxd_url": "https://letterboxd.com/film/i-knew-her-well/",
-  "letterboxd_votes": 12789,
+  "letterboxd_votes": 13048,
   "tmdb_id": "59336",
   "wikidata_id": "Q442390",
   "year": 1965
@@ -5243,6 +5290,9 @@
  },
  "jimhensonschristmastoy": {
   "enriched_at": "2026-12-05"
+ },
+ "jimhensonschristmastoy:1956": {
+  "enriched_at": "2026-12-08"
  },
  "jimqueen": {
   "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/9/5/7/3/8/0/tmdb/vQw05sfFEVCVpysDAU5C8NU1gMO-1200-1200-675-675-crop-000000.jpg?v=2d4514f5c0",
@@ -5298,7 +5348,7 @@
   "enriched_at": "2026-12-06"
  },
  "jouet": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "jouet:1976": {
   "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/9/4/5/4/tmdb/viADylz58ZMoNsnZPCrQMyDbHZY-1200-1200-675-675-crop-000000.jpg?v=10a5e71084",
@@ -5425,7 +5475,7 @@
   "year": 2004
  },
  "kenrussellsdevils:1971": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "kindergarten:2025": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/8c/75/hn/x5/2vmQ4kiRPNqsnWt11qrNeGossWd-1200-1200-675-675-crop-000000.jpg?v=2f9115a80e",
@@ -5730,37 +5780,7 @@
   "year": 2025
  },
  "lawrencearabia:1962": {
-  "backdrop": "https://a.ltrbxd.com/resized/sm/upload/99/4b/qr/9o/lawrence-of-arabia-1200-1200-675-675-crop-000000.jpg?v=083f410dd7",
-  "enriched_at": "2026-09-30",
-  "genres": [
-   "Aventure",
-   "Histoire",
-   "Guerre"
-  ],
-  "genres_en": [
-   "Adventure",
-   "History",
-   "War"
-  ],
-  "genres_fr": [
-   "Aventure",
-   "Histoire",
-   "Guerre"
-  ],
-  "i18n_v": 1,
-  "imdb_id": "tt0056172",
-  "letterboxd_rating": 4.42,
-  "letterboxd_url": "https://letterboxd.com/film/lawrence-of-arabia/",
-  "letterboxd_votes": 419168,
-  "overview": "Pendant la Première Guerre mondiale, un lieutenant britannique devient le commandant de troupes arabes au Moyen-Orient.",
-  "overview_en": "During World War I, English officer Thomas Edward 'T.E.' Lawrence sets out to unite and lead the diverse, often warring, Arab tribes to fight the Turks.",
-  "overview_fr": "Pendant la Première Guerre mondiale, un lieutenant britannique devient le commandant de troupes arabes au Moyen-Orient.",
-  "poster": "https://media.themoviedb.org/t/p/w500/jEXGkKEIuyc6012BFpFJpaGOW5a.jpg",
-  "runtime": 227,
-  "title_en": "Lawrence of Arabia",
-  "title_fr": "Lawrence d’Arabie",
-  "tmdb_id": "947",
-  "year": 1962
+  "enriched_at": "2026-12-08"
  },
  "legendairesfilmsenfamille": {
   "enriched_at": "2026-09-12"
@@ -5824,6 +5844,18 @@
   "tmdb_id": "1736494",
   "wikidata_id": "Q142345216",
   "year": null
+ },
+ "lighthouse:2019": {
+  "backdrop": "https://a.ltrbxd.com/resized/sm/upload/q3/nd/ae/zn/the-lighthouse-1200-1200-675-675-crop-000000.jpg?v=d3734cdd04",
+  "enriched_at": "2026-12-08",
+  "i18n_v": 1,
+  "imdb_id": "tt7984734",
+  "letterboxd_rating": 4.0,
+  "letterboxd_url": "https://letterboxd.com/film/the-lighthouse-2019/",
+  "letterboxd_votes": 1709799,
+  "tmdb_id": "503919",
+  "wikidata_id": "Q55402791",
+  "year": 2019
  },
  "linkinparkunshatter": {
   "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/2/7/3/6/4/6/tmdb/uL1HCc4wmcFcSr1zS3kXX3CNUeE-1200-1200-675-675-crop-000000.jpg?v=8f7f97868b",
@@ -5909,7 +5941,7 @@
   "enriched_at": "2026-10-08"
  },
  "maatrubhumimaywarrestpeace": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "macbeth": {
   "enriched_at": "2026-10-17"
@@ -5967,6 +5999,18 @@
  },
  "magnificentcuckold": {
   "enriched_at": "2026-12-05"
+ },
+ "magnificentcuckold:1964": {
+  "backdrop": "https://a.ltrbxd.com/resized/sm/upload/hj/0q/2s/8h/fs0yOg8HdlApuSrLoVkEkliCO8a-1200-1200-675-675-crop-000000.jpg?v=ba246a5afe",
+  "enriched_at": "2026-12-08",
+  "i18n_v": 1,
+  "imdb_id": "tt0058316",
+  "letterboxd_rating": 3.58,
+  "letterboxd_url": "https://letterboxd.com/film/the-magnificent-cuckold-1964/",
+  "letterboxd_votes": 1603,
+  "tmdb_id": "164777",
+  "wikidata_id": "Q3794523",
+  "year": 1964
  },
  "maintenanceartist:2025": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/3/4/2/7/7/0/1342770-maintenance-artist-0-230-0-345-crop.jpg?v=76922992c6",
@@ -6189,7 +6233,7 @@
   "enriched_at": "2026-10-31"
  },
  "mariemadeleine:2026": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "marquercongo:2026": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/6/0/9/3/5/1/1609351-goal-striking-congo-0-230-0-345-crop.jpg?v=a943cdb00e",
@@ -6257,7 +6301,7 @@
   "enriched_at": "2026-10-21"
  },
  "mayanchapter1malayalam": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "medecinamericain:2026": {
   "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/4/6/4/9/3/2/tmdb/yzNoanH2Jfn5bj7d6reKeaAbd4S-1200-1200-675-675-crop-000000.jpg?v=0562e8da20",
@@ -6314,7 +6358,7 @@
   "year": 2026
  },
  "mesdamesmessieursbrianmulroney:2026": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "messylegends:2025": {
   "enriched_at": "2026-11-28"
@@ -6344,16 +6388,19 @@
   "enriched_at": "2026-10-30"
  },
  "minotaur:2026": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "minotaure:2026": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "mirror": {
   "enriched_at": "2026-10-21"
  },
  "mirzapurmovie": {
   "enriched_at": "2026-09-30"
+ },
+ "misadventurescliffbooth": {
+  "enriched_at": "2026-12-08"
  },
  "misanthropenationaltheatrelive": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/5/5/6/2/0/6/1556206-national-theatre-live-the-misanthrope-0-230-0-345-crop.jpg?v=d0b16cfaca",
@@ -6417,7 +6464,7 @@
   "enriched_at": "2026-10-24"
  },
  "moirocky": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "mommy:2014": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/tg/mx/rm/i0/mommy-2014-1200-1200-675-675-crop-000000.jpg?v=beb8f65b8a",
@@ -6466,12 +6513,12 @@
  },
  "monsieurhire:1989": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/ay/29/m0/3z/sitF7vQxxm3bBsB59WX0DiqOFod-1200-1200-675-675-crop-000000.jpg?v=ec8c784826",
-  "enriched_at": "2026-11-17",
+  "enriched_at": "2026-12-08",
   "i18n_v": 1,
   "imdb_id": "tt0097904",
-  "letterboxd_rating": 3.76,
+  "letterboxd_rating": 3.75,
   "letterboxd_url": "https://letterboxd.com/film/monsieur-hire/",
-  "letterboxd_votes": 6022,
+  "letterboxd_votes": 6093,
   "tmdb_id": "38695",
   "wikidata_id": "Q1217194",
   "year": 1989
@@ -6553,6 +6600,9 @@
   "wikidata_id": "Q1214972",
   "year": 1994
  },
+ "mrbhaarathtamil": {
+  "enriched_at": "2026-12-08"
+ },
  "mrmrspardon": {
   "enriched_at": "2026-10-21"
  },
@@ -6572,7 +6622,7 @@
   "enriched_at": "2026-10-27"
  },
  "murmures:2026": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "musk:2026": {
   "enriched_at": "2026-11-29"
@@ -6897,16 +6947,16 @@
   "year": 2026
  },
  "noeldernestcelestine": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "nostosilritorno": {
   "enriched_at": "2026-10-25"
  },
  "nottinghillcinetricot:1999": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "nouvellebellefamille": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "nouvellesrestaurationsbasques1": {
   "enriched_at": "2026-10-25"
@@ -6921,7 +6971,7 @@
   "enriched_at": "2026-11-18"
  },
  "november1963": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "nuisancebear": {
   "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/4/6/4/2/6/3/tmdb/hqDiQteXWMoyezEmbPy0nRYdUST-1200-1200-675-675-crop-000000.jpg?v=cc004ee045",
@@ -7023,16 +7073,7 @@
   "enriched_at": "2026-10-21"
  },
  "odyssey": {
-  "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/5/6/0/0/0/9/1560009-the-odyssey-2026-1-0-230-0-345-crop.jpg?v=a4f5482add",
-  "enriched_at": "2026-11-17",
-  "i18n_v": 1,
-  "imdb_id": "tt41605854",
-  "letterboxd_rating": 1.9,
-  "letterboxd_url": "https://letterboxd.com/film/the-odyssey-2026-1/",
-  "letterboxd_votes": 1343,
-  "tmdb_id": "1698863",
-  "wikidata_id": "Q142184621",
-  "year": 2026
+  "enriched_at": "2026-12-08"
  },
  "oldbandits:2026": {
   "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/2/5/1/2/8/2/tmdb/ssBROQ3WPs1JB9cyMaEi5rlt9i5-1200-1200-675-675-crop-000000.jpg?v=d4c1103fe3",
@@ -7060,12 +7101,12 @@
  },
  "onceupontimeharlem:2026": {
   "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/4/6/4/8/4/4/tmdb/wk9dLaji3CXpl5FxIYBXR5ojcY6-1200-1200-675-675-crop-000000.jpg?v=c6a01b8a0d",
-  "enriched_at": "2026-11-17",
+  "enriched_at": "2026-12-08",
   "i18n_v": 1,
   "imdb_id": "tt39163347",
-  "letterboxd_rating": 3.99,
+  "letterboxd_rating": 3.98,
   "letterboxd_url": "https://letterboxd.com/film/once-upon-a-time-in-harlem/",
-  "letterboxd_votes": 6764,
+  "letterboxd_votes": 8634,
   "tmdb_id": "1596300",
   "wikidata_id": "Q137610463",
   "year": 2026
@@ -7152,7 +7193,7 @@
   "year": 2026
  },
  "orwell225": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "othermommy": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/2o/3d/bn/sl/smZ8BT4Vzw4iCEppTLCnN8jNYtn-1200-1200-675-675-crop-000000.jpg?v=3661b62b2c",
@@ -7240,7 +7281,7 @@
   "year": 2026
  },
  "paradis:2026": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "paradise": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/2/6/3/2/6/7/1263267-the-paradise-2026-0-230-0-345-crop.jpg?v=efbcb4a5aa",
@@ -7388,13 +7429,13 @@
   "enriched_at": "2026-11-03"
  },
  "patpatrouillefilmmissiondino": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "patpatrouillefilmmissiondinofilmsenfamille": {
   "enriched_at": "2026-10-10"
  },
  "patpatrouillemissiondino": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "patrie": {
   "enriched_at": "2026-12-05"
@@ -7443,7 +7484,7 @@
   "enriched_at": "2026-11-27"
  },
  "pawpatroldinomovie": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "pawpatroldinomoviefamilyfavourites": {
   "enriched_at": "2026-10-10"
@@ -7506,7 +7547,7 @@
   "year": 2025
  },
  "perenoelestordure": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "perfectblue:1997": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/jf/e4/gt/jx/mHG7dpLb0ZScSY3LpP443IHRmjy-1200-1200-675-675-crop-000000.jpg?v=363b875554",
@@ -7602,6 +7643,18 @@
   "tmdb_id": "1024466",
   "year": 2004
  },
+ "petitprincepetitsmodernes:2015": {
+  "backdrop": "https://a.ltrbxd.com/resized/sm/upload/wm/dh/a8/sq/the-little-prince-1200-1200-675-675-crop-000000.jpg?v=189674e838",
+  "enriched_at": "2026-12-08",
+  "i18n_v": 1,
+  "imdb_id": "tt1754656",
+  "letterboxd_rating": 3.98,
+  "letterboxd_url": "https://letterboxd.com/film/the-little-prince-2015/",
+  "letterboxd_votes": 244133,
+  "tmdb_id": "309809",
+  "wikidata_id": "Q16386722",
+  "year": 2015
+ },
  "phantomopera": {
   "enriched_at": "2026-11-03"
  },
@@ -7684,7 +7737,7 @@
   "year": 2025
  },
  "pierremercureecran": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "pinocchio": {
   "enriched_at": "2026-10-18"
@@ -7864,7 +7917,19 @@
   "year": 2020
  },
  "preludefuguesgrivebois:2026": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
+ },
+ "prierepourmitaineperdue:2020": {
+  "backdrop": "https://a.ltrbxd.com/resized/film-poster/6/2/1/0/4/8/621048-prayer-for-a-lost-mitten-0-230-0-345-crop.jpg?v=4e9d0bd8ab",
+  "enriched_at": "2026-12-08",
+  "i18n_v": 1,
+  "imdb_id": "tt12389904",
+  "letterboxd_rating": 3.56,
+  "letterboxd_url": "https://letterboxd.com/film/prayer-for-a-lost-mitten/",
+  "letterboxd_votes": 532,
+  "tmdb_id": "697380",
+  "wikidata_id": "Q97160342",
+  "year": 2020
  },
  "primetime": {
   "enriched_at": "2026-11-21"
@@ -7931,19 +7996,22 @@
   "enriched_at": "2026-11-17"
  },
  "qcc32inconnulac:2013": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "qcc33jetuilelle:1974": {
   "enriched_at": "2026-12-06"
  },
  "qcc34birdcage:1996": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "qccunzipped:1995": {
   "enriched_at": "2026-10-16"
  },
  "qepcshortfilmsshowcase": {
   "enriched_at": "2026-09-24"
+ },
+ "quebeccourtsmetragesdanscourse:2026": {
+  "enriched_at": "2026-12-08"
  },
  "quebecduplessisapres": {
   "enriched_at": "2026-09-15"
@@ -7987,12 +8055,12 @@
  },
  "queenatsea:2026": {
   "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/9/2/1/0/8/0/tmdb/uamyuT0gNRXbS5fgsnLVbydifk7-1200-1200-675-675-crop-000000.jpg?v=4b825ca7d9",
-  "enriched_at": "2026-11-17",
+  "enriched_at": "2026-12-08",
   "i18n_v": 1,
   "imdb_id": "tt27541205",
-  "letterboxd_rating": 3.83,
+  "letterboxd_rating": 3.84,
   "letterboxd_url": "https://letterboxd.com/film/queen-at-sea/",
-  "letterboxd_votes": 6691,
+  "letterboxd_votes": 8046,
   "tmdb_id": "1021848",
   "wikidata_id": "Q137836706",
   "year": 2026
@@ -8004,7 +8072,7 @@
   "enriched_at": "2026-10-07"
  },
  "questionsilence": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "rafales": {
   "enriched_at": "2026-12-02"
@@ -8018,6 +8086,18 @@
   "tmdb_id": "350585",
   "wikidata_id": "Q51539043",
   "year": 1990
+ },
+ "raiseredlantern35e:1991": {
+  "backdrop": "https://a.ltrbxd.com/resized/sm/upload/hf/cr/z0/d7/raise-the-red-lantern-1200-1200-675-675-crop-000000.jpg?v=e062584d78",
+  "enriched_at": "2026-12-08",
+  "i18n_v": 1,
+  "imdb_id": "tt0101640",
+  "letterboxd_rating": 4.36,
+  "letterboxd_url": "https://letterboxd.com/film/raise-the-red-lantern/",
+  "letterboxd_votes": 68369,
+  "tmdb_id": "10404",
+  "wikidata_id": "Q665146",
+  "year": 1991
  },
  "raiseredlantern35th:1991": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/hf/cr/z0/d7/raise-the-red-lantern-1200-1200-675-675-crop-000000.jpg?v=e062584d78",
@@ -8056,7 +8136,7 @@
   "year": 2026
  },
  "ramayana": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "ramayanaexperience": {
   "enriched_at": "2026-11-12"
@@ -8208,7 +8288,7 @@
   "year": 1995
  },
  "reglejeu:1939": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "rembrandt": {
   "enriched_at": "2026-11-03"
@@ -8299,7 +8379,7 @@
   "year": 2026
  },
  "rexdinosaursstory:1993": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "ridmcettemaison:2022": {
   "enriched_at": "2026-11-18"
@@ -9122,7 +9202,7 @@
   "enriched_at": "2026-12-03"
  },
  "spidermanjournouveau": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "stalker:1979": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/hm/9i/xs/np/stalker-1200-1200-675-675-crop-000000.jpg?v=cb028d9961",
@@ -9263,6 +9343,9 @@
   "tmdb_id": "11906",
   "wikidata_id": "Q546900",
   "year": 1977
+ },
+ "swanlakeeng": {
+  "enriched_at": "2026-12-08"
  },
  "swanlakeparisballet": {
   "enriched_at": "2026-12-07"
@@ -9498,7 +9581,7 @@
   "year": 1996
  },
  "traintamil": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "traintobusan10th:2016": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/11/sk/ys/wg/train-to-busan-1200-1200-675-675-crop-000000.jpg?v=e747d81711",
@@ -10000,6 +10083,18 @@
   "tmdb_id": "677558",
   "year": 2026
  },
+ "vingtiemesiecle:2019": {
+  "backdrop": "https://a.ltrbxd.com/resized/sm/upload/ta/b5/lo/ef/twentieth-century-1200-1200-675-675-crop-000000.jpg?v=cf24d7a240",
+  "enriched_at": "2026-12-08",
+  "i18n_v": 1,
+  "imdb_id": "tt7969836",
+  "letterboxd_rating": 3.71,
+  "letterboxd_url": "https://letterboxd.com/film/the-twentieth-century/",
+  "letterboxd_votes": 7489,
+  "tmdb_id": "582871",
+  "wikidata_id": "Q66506945",
+  "year": 2019
+ },
  "violencecorpsautre": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/4/2/6/5/2/5/1426525-nobodys-violence-0-230-0-345-crop.jpg?v=855b9f94fb",
   "enriched_at": "2026-11-18",
@@ -10014,12 +10109,12 @@
  },
  "violencecorpsautre:2026": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/4/2/6/5/2/5/1426525-nobodys-violence-0-230-0-345-crop.jpg?v=855b9f94fb",
-  "enriched_at": "2026-11-11",
+  "enriched_at": "2026-12-08",
   "i18n_v": 1,
   "imdb_id": "tt38512625",
   "letterboxd_rating": 3.26,
   "letterboxd_url": "https://letterboxd.com/film/nobodys-violence/",
-  "letterboxd_votes": 684,
+  "letterboxd_votes": 763,
   "tmdb_id": "1552242",
   "wikidata_id": "Q136376466",
   "year": 2026
@@ -10121,10 +10216,17 @@
   "year": 2026
  },
  "vrushakarma": {
-  "enriched_at": "2026-12-05"
+  "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/2/7/9/7/7/2/tmdb/q5GrH7opo6RBVGsJTiIwmFrMxRb-1200-1200-675-675-crop-000000.jpg?v=3e45eb4897",
+  "enriched_at": "2026-12-08",
+  "i18n_v": 1,
+  "imdb_id": "tt28666886",
+  "letterboxd_url": "https://letterboxd.com/film/vrushakarma/",
+  "tmdb_id": "1395627",
+  "wikidata_id": "Q142307220",
+  "year": null
  },
  "vrushakarmatelugu": {
-  "enriched_at": "2026-12-05"
+  "enriched_at": "2026-12-08"
  },
  "vvaanforceforrest": {
   "enriched_at": "2026-09-29"
@@ -10285,6 +10387,18 @@
   "wikidata_id": "Q123058740",
   "year": 2026
  },
+ "wildwoodcontreemalefique:2026": {
+  "backdrop": "https://a.ltrbxd.com/resized/sm/upload/kz/x8/8m/qv/wildwood-1200-1200-675-675-crop-000000.jpg?v=0ba3318d2e",
+  "enriched_at": "2026-12-08",
+  "i18n_v": 1,
+  "imdb_id": "tt2056785",
+  "letterboxd_rating": 4.37,
+  "letterboxd_url": "https://letterboxd.com/film/wildwood-2026/",
+  "letterboxd_votes": 698958,
+  "tmdb_id": "791523",
+  "wikidata_id": "Q123058740",
+  "year": 2026
+ },
  "winterkeptuswarm:1965": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/q5/lh/gb/q0/winter-1200-1200-675-675-crop-000000.jpg?v=e56974d417",
   "enriched_at": "2026-10-13",
@@ -10401,6 +10515,9 @@
  },
  "zeroadbirthchrist": {
   "enriched_at": "2026-12-07"
+ },
+ "zeroadbirthchristspecialeventpricing": {
+  "enriched_at": "2026-12-08"
  },
  "zerod": {
   "enriched_at": "2026-12-06"

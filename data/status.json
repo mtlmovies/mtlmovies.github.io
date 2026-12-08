@@ -1,67 +1,67 @@
 {
- "generated_at": "2026-12-07T23:44:07+00:00",
+ "generated_at": "2026-12-08T21:23:13+00:00",
  "counts": {
-  "movies": 216,
+  "movies": 225,
   "venues": 26,
-  "showtimes": 4378
+  "showtimes": 4535
  },
  "sources": [
   {
    "source": "cinemacinema",
    "ok": true,
-   "screenings": 462,
+   "screenings": 422,
    "venues": 3,
-   "seconds": 41.0
+   "seconds": 340.2
   },
   {
    "source": "cinemamoderne",
    "ok": true,
-   "screenings": 36,
+   "screenings": 61,
    "venues": 1,
-   "seconds": 1.8
+   "seconds": 27.2
   },
   {
    "source": "ticketacces",
    "ok": true,
-   "screenings": 46,
+   "screenings": 43,
    "venues": 2,
-   "seconds": 44.7
+   "seconds": 18.9
   },
   {
    "source": "cineplex",
    "ok": true,
-   "screenings": 1743,
+   "screenings": 1450,
    "venues": 11,
-   "seconds": 57.2
+   "seconds": 44.1
   },
   {
    "source": "cinestarz",
    "ok": true,
-   "screenings": 1956,
+   "screenings": 2398,
    "venues": 7,
-   "seconds": 27.2
+   "seconds": 25.4
   },
   {
    "source": "guzzo",
    "ok": true,
    "screenings": 0,
    "venues": 1,
-   "seconds": 2.1
+   "seconds": 1.4
   },
   {
    "source": "cinematheque",
    "ok": true,
-   "screenings": 135,
+   "screenings": 161,
    "venues": 1,
-   "seconds": 127.3
+   "seconds": 107.3
   },
   {
    "source": "outremont",
    "ok": false,
    "screenings": 0,
    "venues": 0,
-   "error": "RuntimeError: 6 cinema events listed, none with a start time. Their programme publishes dates only, and the start times are held in a Tuxedo box office with no publicly readable source (Firebase RTDB denies every path even to an anonymous session; Firestore is disabled; no sitemap or feed).",
-   "seconds": 4.0
+   "error": "RuntimeError: 5 cinema events listed, none with a start time. Their programme publishes dates only, and the start times are held in a Tuxedo box office with no publicly readable source (Firebase RTDB denies every path even to an anonymous session; Firestore is disabled; no sitemap or feed).",
+   "seconds": 3.1
   }
  ]
 }
