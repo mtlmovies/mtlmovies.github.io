@@ -83,6 +83,9 @@
   "tmdb_id": "767524",
   "year": 1977
  },
+ "2poucesenhautcarte": {
+  "enriched_at": "2026-12-12"
+ },
  "3princessespourroland": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/5/3/8/2/6/9/538269-trois-princesses-pour-roland-0-230-0-345-crop.jpg?v=b635141e32",
   "enriched_at": "2026-09-24",
@@ -2688,8 +2691,14 @@
  "deux:2019": {
   "enriched_at": "2026-11-02"
  },
+ "deuxoutroischosesquejesaisdelle": {
+  "enriched_at": "2026-12-12"
+ },
  "diables": {
   "enriched_at": "2026-10-20"
+ },
+ "diamantsnuit": {
+  "enriched_at": "2026-12-12"
  },
  "diaryshinjukuthief": {
   "enriched_at": "2026-09-24"
@@ -3923,6 +3932,18 @@
  "girlfriends": {
   "enriched_at": "2026-12-12"
  },
+ "girlfriends:1978": {
+  "backdrop": "https://a.ltrbxd.com/resized/sm/upload/s2/ou/un/bf/girlfriends-1200-1200-675-675-crop-000000.jpg?v=bc99ac5ad5",
+  "enriched_at": "2026-12-12",
+  "i18n_v": 1,
+  "imdb_id": "tt0077613",
+  "letterboxd_rating": 3.89,
+  "letterboxd_url": "https://letterboxd.com/film/girlfriends-1978/",
+  "letterboxd_votes": 31976,
+  "tmdb_id": "111469",
+  "wikidata_id": "Q5564531",
+  "year": 1978
+ },
  "girlfromparma": {
   "enriched_at": "2026-11-30"
  },
@@ -4715,6 +4736,9 @@
   "wikidata_id": "Q134520822",
   "year": 2026
  },
+ "howtostealmillion": {
+  "enriched_at": "2026-12-12"
+ },
  "hundredsbeavers:2022": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/43/iv/r5/4g/hundreds-1200-1200-675-675-crop-000000.jpg?v=15f9aa37e6",
   "enriched_at": "2026-11-27",
@@ -4876,6 +4900,12 @@
  },
  "influencerprojectspecialeventpricing": {
   "enriched_at": "2026-10-06"
+ },
+ "infonieinachevee": {
+  "enriched_at": "2026-12-12"
+ },
+ "inherentvice": {
+  "enriched_at": "2026-12-12"
  },
  "inheritors:2023": {
   "enriched_at": "2026-11-01"
@@ -5241,6 +5271,9 @@
   "title_fr": "It Ends",
   "tmdb_id": "1422011",
   "year": 2026
+ },
+ "ivredamour:2002": {
+  "enriched_at": "2026-12-12"
  },
  "iwantyoursex": {
   "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/1/7/0/9/5/4/tmdb/qNZm0m1WWjYx8UVyrEkEwN4dgyl-1200-1200-675-675-crop-000000.jpg?v=ad8344b874",
@@ -5958,6 +5991,9 @@
  "libreschoisir:2025": {
   "enriched_at": "2026-11-16"
  },
+ "licoricepizza": {
+  "enriched_at": "2026-12-12"
+ },
  "lifejorgeluisborges:2026": {
   "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/6/0/2/6/2/5/tmdb/njAKIRAbuteJmFR4Spi4eZreIpF-1200-1200-675-675-crop-000000.jpg?v=f46c18ad7f",
   "enriched_at": "2026-12-07",
@@ -6153,6 +6189,9 @@
   "tmdb_id": "",
   "wikidata_id": "Q139525887",
   "year": null
+ },
+ "maitre": {
+  "enriched_at": "2026-12-12"
  },
  "makingmarieantoinette": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/6/1/9/2/5/9/1619259-making-marie-antoinette-0-230-0-345-crop.jpg?v=80ac334bbf",
@@ -6751,6 +6790,9 @@
   "tmdb_id": "260579",
   "year": 2013
  },
+ "mourirtuetete": {
+  "enriched_at": "2026-12-12"
+ },
  "mouthmadness": {
   "enriched_at": "2026-10-18"
  },
@@ -7292,6 +7334,18 @@
  "onceupontimemiddleeast": {
   "enriched_at": "2026-10-22"
  },
+ "onebattleafteranother": {
+  "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/9/5/1/2/7/7/tmdb/ev06XwWLSoTG2DkLlsllAhlWGsk-1200-1200-675-675-crop-000000.jpg?v=cf6bcc5601",
+  "enriched_at": "2026-12-12",
+  "i18n_v": 1,
+  "imdb_id": "tt30144839",
+  "letterboxd_rating": 4.11,
+  "letterboxd_url": "https://letterboxd.com/film/one-battle-after-another/",
+  "letterboxd_votes": 2965753,
+  "tmdb_id": "1054867",
+  "wikidata_id": "Q117085614",
+  "year": 2025
+ },
  "onenightonly": {
   "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/3/1/1/6/7/7/tmdb/mfgNUnFB25BNIwe9iPJ17cUN64S-1200-1200-675-675-crop-000000.jpg?v=7297a64765",
   "enriched_at": "2026-09-09",
@@ -7771,6 +7825,9 @@
  "perspectivessourdestourne:2025": {
   "enriched_at": "2026-10-04"
  },
+ "petitesmarguerites": {
+  "enriched_at": "2026-12-12"
+ },
  "petitevieux": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/0/8/1/7/1/2/1081712-blue-sky-jo-0-230-0-345-crop.jpg?v=9dc98a6baf",
   "enriched_at": "2026-09-09",
@@ -7847,6 +7904,9 @@
  },
  "phantomopera": {
   "enriched_at": "2026-11-03"
+ },
+ "phantomthread": {
+  "enriched_at": "2026-12-12"
  },
  "philadelphiastory:1940": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/fb/5g/0b/qp/the-philadelphia-story-1200-1200-675-675-crop-000000.jpg?v=0700316506",
@@ -8679,6 +8739,9 @@
   "tmdb_id": "1705776",
   "year": 2026
  },
+ "rondecrime:1958": {
+  "enriched_at": "2026-12-12"
+ },
  "room:2003": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/ay/jb/b5/xa/the-room-1200-1200-675-675-crop-000000.jpg?v=b2e17b62e4",
   "enriched_at": "2026-10-21",
@@ -9509,6 +9572,9 @@
   "tmdb_id": "47735",
   "year": 1953
  },
+ "sunrisesongtwohumans": {
+  "enriched_at": "2026-12-12"
+ },
  "supergirl": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/3o/6q/to/c2/supergirl-1200-1200-675-675-crop-000000.jpg?v=2f313fc514",
   "enriched_at": "2026-09-09",
@@ -9680,6 +9746,9 @@
   "wikidata_id": "Q914157",
   "year": 1968
  },
+ "therewillbeblood": {
+  "enriched_at": "2026-12-12"
+ },
  "threebillboardsoutsideebbingmissouri": {
   "enriched_at": "2026-10-29"
  },
@@ -9763,6 +9832,9 @@
  },
  "tracesjustice": {
   "enriched_at": "2026-11-17"
+ },
+ "trainsetroitementsurveilles": {
+  "enriched_at": "2026-12-12"
  },
  "trainspotting30th:1996": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/jq/84/k3/al/trainspotting-55-1200-1200-675-675-crop-000000.jpg?v=c019cea1ec",
@@ -10224,6 +10296,9 @@
  },
  "viking:2022": {
   "enriched_at": "2026-10-20"
+ },
+ "villageenchante": {
+  "enriched_at": "2026-12-12"
  },
  "villeneuveascensiondlegende:2026": {
   "enriched_at": "2026-12-10"
@@ -10741,6 +10816,9 @@
  },
  "ziggystardustspidersfrommars:1979": {
   "enriched_at": "2026-09-21"
+ },
+ "zonedechos": {
+  "enriched_at": "2026-12-12"
  },
  "zonedessai:2026": {
   "enriched_at": "2026-10-22"
