@@ -3153,6 +3153,9 @@
  "entretienavecanneclairepoirier": {
   "enriched_at": "2026-12-12"
  },
+ "entretienavecanneclairepoirier:2003": {
+  "enriched_at": "2026-12-14"
+ },
  "escondites:2026": {
   "enriched_at": "2026-12-13"
  },
@@ -4358,6 +4361,18 @@
  },
  "hardeight": {
   "enriched_at": "2026-12-12"
+ },
+ "hardeight:1996": {
+  "backdrop": "https://a.ltrbxd.com/resized/sm/upload/pd/kv/oh/1n/hard-eight-1200-1200-675-675-crop-000000.jpg?v=61fe9adc4d",
+  "enriched_at": "2026-12-14",
+  "i18n_v": 1,
+  "imdb_id": "tt0119256",
+  "letterboxd_rating": 3.62,
+  "letterboxd_url": "https://letterboxd.com/film/hard-eight/",
+  "letterboxd_votes": 150990,
+  "tmdb_id": "8052",
+  "wikidata_id": "Q1752509",
+  "year": 1996
  },
  "haunted": {
   "enriched_at": "2026-10-22"
@@ -6615,6 +6630,16 @@
  },
  "mereenfille": {
   "enriched_at": "2026-12-12"
+ },
+ "mereenfille:1968": {
+  "backdrop": "https://a.ltrbxd.com/resized/sm/upload/j6/o6/rp/8r/eUSo8OmG14WjZYDUl5QL1r0W18g-1200-1200-675-675-crop-000000.jpg?v=a8899517f5",
+  "enriched_at": "2026-12-14",
+  "i18n_v": 1,
+  "imdb_id": "tt0236514",
+  "letterboxd_url": "https://letterboxd.com/film/from-mother-to-daughter-1968/",
+  "tmdb_id": "452061",
+  "wikidata_id": "Q59693126",
+  "year": 1969
  },
  "mesdamesmessieursbrianmulroney:2026": {
   "enriched_at": "2026-12-11"
