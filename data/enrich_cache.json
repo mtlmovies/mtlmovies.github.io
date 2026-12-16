@@ -537,6 +537,9 @@
   "wikidata_id": "Q158047",
   "year": 1930
  },
+ "angrybirds3film": {
+  "enriched_at": "2026-12-16"
+ },
  "angrybirdsfilm3": {
   "enriched_at": "2026-12-14"
  },
@@ -2700,6 +2703,14 @@
   "title_fr": "Death by Hanging",
   "tmdb_id": "98193",
   "year": 1968
+ },
+ "debut": {
+  "enriched_at": "2026-12-16",
+  "i18n_v": 1,
+  "imdb_id": "tt34718200",
+  "tmdb_id": "1391239",
+  "wikidata_id": "Q133885802",
+  "year": 2026
  },
  "declinempireamericain": {
   "enriched_at": "2026-10-22"
@@ -8346,7 +8357,7 @@
   "year": 2020
  },
  "preludefuguesgrivebois": {
-  "enriched_at": "2026-12-10"
+  "enriched_at": "2026-12-16"
  },
  "preludefuguesgrivebois:2026": {
   "enriched_at": "2026-12-14"
