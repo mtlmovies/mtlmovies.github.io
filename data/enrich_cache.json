@@ -2764,6 +2764,14 @@
  "deuxoutroischosesquejesaisdelle": {
   "enriched_at": "2026-12-15"
  },
+ "deuxoutroischosesquejesaisdelle:1967": {
+  "enriched_at": "2026-12-16",
+  "i18n_v": 1,
+  "imdb_id": "tt0060304",
+  "tmdb_id": "8074",
+  "wikidata_id": "Q232217",
+  "year": 1967
+ },
  "diables": {
   "enriched_at": "2026-10-20"
  },
@@ -4331,6 +4339,14 @@
  "haiwaanhinengsub": {
   "enriched_at": "2026-09-09"
  },
+ "hamnet:2025": {
+  "enriched_at": "2026-12-16",
+  "i18n_v": 1,
+  "imdb_id": "tt14905854",
+  "tmdb_id": "858024",
+  "wikidata_id": "Q122741016",
+  "year": 2025
+ },
  "hantee": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/0/3/9/6/9/6/1039696-hantee-0-230-0-345-crop.jpg?v=291e5e88b8",
   "enriched_at": "2026-12-07",
@@ -4854,6 +4870,14 @@
  },
  "howtostealmillion": {
   "enriched_at": "2026-12-15"
+ },
+ "howtostealmillion:1966": {
+  "enriched_at": "2026-12-16",
+  "i18n_v": 1,
+  "imdb_id": "tt0060522",
+  "tmdb_id": "3001",
+  "wikidata_id": "Q658847",
+  "year": 1966
  },
  "hundredsbeavers:2022": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/43/iv/r5/4g/hundreds-1200-1200-675-675-crop-000000.jpg?v=15f9aa37e6",
@@ -6340,6 +6364,14 @@
  "maitre": {
   "enriched_at": "2026-12-15"
  },
+ "maitre:2012": {
+  "enriched_at": "2026-12-16",
+  "i18n_v": 1,
+  "imdb_id": "tt1560747",
+  "tmdb_id": "68722",
+  "wikidata_id": "Q283586",
+  "year": 2012
+ },
  "makingmarieantoinette": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/6/1/9/2/5/9/1619259-making-marie-antoinette-0-230-0-345-crop.jpg?v=80ac334bbf",
   "enriched_at": "2026-10-23",
@@ -6955,6 +6987,14 @@
  },
  "mourirtuetete": {
   "enriched_at": "2026-12-15"
+ },
+ "mourirtuetete:1979": {
+  "enriched_at": "2026-12-16",
+  "i18n_v": 1,
+  "imdb_id": "tt0079581",
+  "tmdb_id": "191299",
+  "wikidata_id": "Q3326141",
+  "year": 1979
  },
  "mouthmadness": {
   "enriched_at": "2026-10-18"
@@ -8247,6 +8287,14 @@
   "runtime": 66,
   "tmdb_id": "1650665",
   "year": 2026
+ },
+ "poete:2025": {
+  "enriched_at": "2026-12-16",
+  "i18n_v": 1,
+  "imdb_id": "tt36544524",
+  "tmdb_id": "1465563",
+  "wikidata_id": "Q134278077",
+  "year": 2025
  },
  "polarexpressfamilyfavourites": {
   "enriched_at": "2026-12-10"
@@ -10289,6 +10337,14 @@
  "v": {
   "enriched_at": "2026-10-13"
  },
+ "valeursentimentale:2025": {
+  "enriched_at": "2026-12-16",
+  "i18n_v": 1,
+  "imdb_id": "tt27714581",
+  "tmdb_id": "1124566",
+  "wikidata_id": "Q130284179",
+  "year": 2025
+ },
  "vampirehumanistecherchesuicidaireconsentant": {
   "enriched_at": "2026-09-30"
  },
@@ -10483,6 +10539,9 @@
  },
  "villageenchante": {
   "enriched_at": "2026-12-15"
+ },
+ "villageenchante:2016": {
+  "enriched_at": "2026-12-16"
  },
  "villeneuveascensiondlegende:2026": {
   "enriched_at": "2026-12-16"
