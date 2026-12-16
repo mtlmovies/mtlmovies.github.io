@@ -320,6 +320,14 @@
  "allmygoodcountrymen": {
   "enriched_at": "2026-12-15"
  },
+ "allmygoodcountrymen:1969": {
+  "enriched_at": "2026-12-16",
+  "i18n_v": 1,
+  "imdb_id": "tt0063791",
+  "tmdb_id": "46659",
+  "wikidata_id": "Q2756357",
+  "year": 1969
+ },
  "allumezmoteursstartyourengines:2026": {
   "enriched_at": "2026-12-07"
  },
@@ -1488,13 +1496,9 @@
   "enriched_at": "2026-10-08"
  },
  "bolanegra:2026": {
-  "backdrop": "https://a.ltrbxd.com/resized/sm/upload/bn/s6/4i/13/8TzXngI47d60TFnM5i91PAlXdKo-1200-1200-675-675-crop-000000.jpg?v=84dd117ec3",
-  "enriched_at": "2026-11-25",
+  "enriched_at": "2026-12-16",
   "i18n_v": 1,
   "imdb_id": "tt35511966",
-  "letterboxd_rating": 4.46,
-  "letterboxd_url": "https://letterboxd.com/film/la-bola-negra/",
-  "letterboxd_votes": 384408,
   "tmdb_id": "1422041",
   "wikidata_id": "Q134548431",
   "year": 2026
@@ -1851,7 +1855,7 @@
   "enriched_at": "2026-12-14"
  },
  "cameronwinteratcarnegiehall:2026": {
-  "enriched_at": "2026-11-11"
+  "enriched_at": "2026-12-16"
  },
  "canneslions2026internationalfestivalcreativity:2026": {
   "enriched_at": "2026-12-14"
@@ -2227,7 +2231,7 @@
   "enriched_at": "2026-11-05"
  },
  "cinemaparadisocoupscoeurequipe:1988": {
-  "enriched_at": "2026-12-13"
+  "enriched_at": "2026-12-16"
  },
  "cinemaparadisostaffpicks:1988": {
   "enriched_at": "2026-12-05"
@@ -2602,7 +2606,10 @@
   "year": 1997
  },
  "cyranobergerac": {
-  "enriched_at": "2026-12-13"
+  "enriched_at": "2026-12-16"
+ },
+ "dameblanche:2026": {
+  "enriched_at": "2026-12-16"
  },
  "danemarkilesferoeroyaumebonheur": {
   "enriched_at": "2026-12-08"
@@ -2712,6 +2719,9 @@
  "deer": {
   "enriched_at": "2026-12-15"
  },
+ "deer:2026": {
+  "enriched_at": "2026-12-16"
+ },
  "delivrenousmal": {
   "enriched_at": "2026-11-17"
  },
@@ -2748,6 +2758,14 @@
  },
  "diamantsnuit": {
   "enriched_at": "2026-12-15"
+ },
+ "diamantsnuit:1964": {
+  "enriched_at": "2026-12-16",
+  "i18n_v": 1,
+  "imdb_id": "tt0058001",
+  "tmdb_id": "100589",
+  "wikidata_id": "Q3564657",
+  "year": 1964
  },
  "diaryshinjukuthief": {
   "enriched_at": "2026-09-24"
@@ -3020,7 +3038,7 @@
   "enriched_at": "2026-11-17"
  },
  "dunepremierepartie:2021": {
-  "enriched_at": "2026-12-13"
+  "enriched_at": "2026-12-16"
  },
  "dunetroisiemepartie:2026": {
   "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/0/5/7/4/6/1/tmdb/fgISFNlz8ZBplHa5cNXDsPe6VYK-1200-1200-675-675-crop-000000.jpg?v=36c20f30db",
@@ -3108,13 +3126,9 @@
   "enriched_at": "2026-12-13"
  },
  "elsinore": {
-  "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/4/6/7/5/9/6/tmdb/6pMg3GaEamYdBvsuJfHPc12KXAz-1200-1200-675-675-crop-000000.jpg?v=b90eb6c108",
-  "enriched_at": "2026-11-25",
+  "enriched_at": "2026-12-16",
   "i18n_v": 1,
   "imdb_id": "tt37363222",
-  "letterboxd_rating": 3.87,
-  "letterboxd_url": "https://letterboxd.com/film/elsinore/",
-  "letterboxd_votes": 11869,
   "tmdb_id": "1599230",
   "wikidata_id": "Q137722359",
   "year": 2026
@@ -3180,7 +3194,7 @@
   "enriched_at": "2026-12-14"
  },
  "escondites:2026": {
-  "enriched_at": "2026-12-13"
+  "enriched_at": "2026-12-16"
  },
  "espoir": {
   "backdrop": "https://s.ltrbxd.com/static/img/default-share-7md9L34t.png",
@@ -3412,7 +3426,7 @@
   "enriched_at": "2026-10-14"
  },
  "festivalpleinecransoireedouverture": {
-  "enriched_at": "2026-12-13"
+  "enriched_at": "2026-12-16"
  },
  "festivalsatellitesprogram1:2026": {
   "enriched_at": "2026-09-24"
@@ -3458,10 +3472,10 @@
   "year": 2026
  },
  "fforfake": {
-  "enriched_at": "2026-12-13"
+  "enriched_at": "2026-12-16"
  },
  "filfilmcorset:2026": {
-  "enriched_at": "2026-12-13"
+  "enriched_at": "2026-12-16"
  },
  "filfilmjusteillusion:2026": {
   "enriched_at": "2026-09-27"
@@ -3503,6 +3517,9 @@
  },
  "fillesroy": {
   "enriched_at": "2026-12-15"
+ },
+ "fillesroy:1962": {
+  "enriched_at": "2026-12-16"
  },
  "filmlegojourneefamiliale": {
   "enriched_at": "2026-11-14"
@@ -3754,7 +3771,7 @@
   "enriched_at": "2026-12-05"
  },
  "franchirseuilthroughthreshold": {
-  "enriched_at": "2026-12-13"
+  "enriched_at": "2026-12-16"
  },
  "francoise:2026": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/3/6/0/3/7/6/1360376-francoise-2026-0-230-0-345-crop.jpg?v=977cb6f189",
@@ -4036,7 +4053,7 @@
   "enriched_at": "2026-11-21"
  },
  "godzillaminuszerominuscolor": {
-  "enriched_at": "2026-12-13"
+  "enriched_at": "2026-12-16"
  },
  "goforbroke2": {
   "enriched_at": "2026-10-27"
@@ -4412,13 +4429,9 @@
   "enriched_at": "2026-10-22"
  },
  "heartbeast": {
-  "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/1/4/7/4/6/8/tmdb/bicMU6xVD5deVyKP2azpyx7xkmH-1200-1200-675-675-crop-000000.jpg?v=33c9689044",
-  "enriched_at": "2026-11-17",
+  "enriched_at": "2026-12-16",
   "i18n_v": 1,
   "imdb_id": "tt7526136",
-  "letterboxd_rating": 3.29,
-  "letterboxd_url": "https://letterboxd.com/film/heart-of-the-beast-2026/",
-  "letterboxd_votes": 231551,
   "tmdb_id": "1263337",
   "wikidata_id": "Q131900904",
   "year": 2026
@@ -4507,7 +4520,7 @@
   "enriched_at": "2026-10-29"
  },
  "her:2013": {
-  "enriched_at": "2026-12-13"
+  "enriched_at": "2026-12-16"
  },
  "heritiers": {
   "enriched_at": "2026-11-01"
@@ -4775,13 +4788,9 @@
   "enriched_at": "2026-10-21"
  },
  "hours:2002": {
-  "backdrop": "https://a.ltrbxd.com/resized/sm/upload/cg/ah/6o/hp/the-hours-1200-1200-675-675-crop-000000.jpg?v=99fa5f7396",
-  "enriched_at": "2026-11-25",
+  "enriched_at": "2026-12-16",
   "i18n_v": 1,
   "imdb_id": "tt0274558",
-  "letterboxd_rating": 3.87,
-  "letterboxd_url": "https://letterboxd.com/film/the-hours/",
-  "letterboxd_votes": 144735,
   "tmdb_id": "590",
   "wikidata_id": "Q157044",
   "year": 2002
@@ -4877,7 +4886,7 @@
   "year": 1983
  },
  "hungergamesleversoleilsurmoisson": {
-  "enriched_at": "2026-12-13"
+  "enriched_at": "2026-12-16"
  },
  "hungergamessunrisereaping": {
   "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/1/8/2/6/9/2/tmdb/5h9vKBzB6iOde9k6rGpLJ4hyIdm-1200-1200-675-675-crop-000000.jpg?v=530ad16b20",
@@ -4967,7 +4976,7 @@
   "year": 2010
  },
  "indemysteresgange": {
-  "enriched_at": "2026-12-13"
+  "enriched_at": "2026-12-16"
  },
  "influencerproject": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/5/1/7/5/9/4/1517594-the-influencer-project-0-230-0-345-crop.jpg?v=0e25ee66fe",
@@ -5010,7 +5019,7 @@
   "enriched_at": "2026-11-01"
  },
  "ink": {
-  "enriched_at": "2026-12-13"
+  "enriched_at": "2026-12-16"
  },
  "innocente": {
   "backdrop": "https://s.ltrbxd.com/static/img/default-share-BreRymVw.png",
@@ -5230,6 +5239,9 @@
   "runtime": 78,
   "tmdb_id": "1293858",
   "year": 2025
+ },
+ "intimatelighting": {
+  "enriched_at": "2026-12-16"
  },
  "invitation:2026": {
   "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/8/5/4/8/3/1/tmdb/lEwqBGNR65KZv6Ej5ufcmhZu2y2-1200-1200-675-675-crop-000000.jpg?v=0c1941692d",
@@ -5596,7 +5608,7 @@
   "year": 1971
  },
  "josephine:2026": {
-  "enriched_at": "2026-12-13"
+  "enriched_at": "2026-12-16"
  },
  "jouet": {
   "enriched_at": "2026-12-08"
@@ -5807,13 +5819,9 @@
   "year": 2026
  },
  "koyaanisqatsi:1982": {
-  "backdrop": "https://a.ltrbxd.com/resized/sm/upload/o6/3h/yp/ch/koyaanisqatsi-1200-1200-675-675-crop-000000.jpg?v=a9e3b2f3ef",
-  "enriched_at": "2026-11-25",
+  "enriched_at": "2026-12-16",
   "i18n_v": 1,
   "imdb_id": "tt0085809",
-  "letterboxd_rating": 4.32,
-  "letterboxd_url": "https://letterboxd.com/film/koyaanisqatsi/",
-  "letterboxd_votes": 99876,
   "tmdb_id": "11314",
   "wikidata_id": "Q1127828",
   "year": 1982
@@ -6196,6 +6204,9 @@
  "lovemetender": {
   "enriched_at": "2026-10-27"
  },
+ "lovesblonde": {
+  "enriched_at": "2026-12-16"
+ },
  "luisa:2025": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/3/7/3/9/6/1/1373961-luisa-2025-1-0-230-0-345-crop.jpg?v=97c1290d42",
   "enriched_at": "2026-09-09",
@@ -6295,6 +6306,14 @@
  },
  "magnolia": {
   "enriched_at": "2026-12-15"
+ },
+ "magnolia:1999": {
+  "enriched_at": "2026-12-16",
+  "i18n_v": 1,
+  "imdb_id": "tt0175880",
+  "tmdb_id": "334",
+  "wikidata_id": "Q588420",
+  "year": 1999
  },
  "maintenanceartist:2025": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/3/4/2/7/7/0/1342770-maintenance-artist-0-230-0-345-crop.jpg?v=76922992c6",
@@ -6533,7 +6552,7 @@
   "enriched_at": "2026-12-14"
  },
  "marketalazarova": {
-  "enriched_at": "2026-12-13"
+  "enriched_at": "2026-12-16"
  },
  "marquercongo:2026": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/6/0/9/3/5/1/1609351-goal-striking-congo-0-230-0-345-crop.jpg?v=a943cdb00e",
@@ -6693,7 +6712,7 @@
   "year": 1969
  },
  "mesdamesmessieursbrianmulroney:2026": {
-  "enriched_at": "2026-12-11"
+  "enriched_at": "2026-12-16"
  },
  "messylegends:2025": {
   "enriched_at": "2026-11-28"
@@ -7097,7 +7116,7 @@
   "enriched_at": "2026-12-13"
  },
  "nausicaavalleywind:1984": {
-  "enriched_at": "2026-12-13"
+  "enriched_at": "2026-12-16"
  },
  "naza": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/4g/94/d6/gn/qkuEfYYOZTW6ymbZMeyJeYQaMd7-1200-1200-675-675-crop-000000.jpg?v=48df2c0386",
@@ -7422,7 +7441,7 @@
   "enriched_at": "2026-11-08"
  },
  "odyssee": {
-  "enriched_at": "2026-12-13"
+  "enriched_at": "2026-12-16"
  },
  "odyssey": {
   "enriched_at": "2026-12-14"
@@ -7440,7 +7459,7 @@
   "year": 2026
  },
  "ombiliclimbeslimbo:2026": {
-  "enriched_at": "2026-12-13"
+  "enriched_at": "2026-12-16"
  },
  "omchapter1udhirambloodwood": {
   "enriched_at": "2026-11-30"
@@ -7604,7 +7623,7 @@
   "enriched_at": "2026-11-08"
  },
  "oviolentenuit2": {
-  "enriched_at": "2026-12-13"
+  "enriched_at": "2026-12-16"
  },
  "ozzyblacksabbathbacktobeginning": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/3/9/1/5/3/4/1391534-back-to-the-beginning-ozzys-final-bow-0-230-0-345-crop.jpg?v=da2c0c6e1b",
@@ -7750,7 +7769,7 @@
   "year": 1976
  },
  "partagesensiblepartitionperceptible:2026": {
-  "enriched_at": "2026-12-13"
+  "enriched_at": "2026-12-16"
  },
  "parthasard": {
   "enriched_at": "2026-10-04"
@@ -7833,7 +7852,7 @@
   "enriched_at": "2026-12-05"
  },
  "patrie:2026": {
-  "enriched_at": "2026-12-13"
+  "enriched_at": "2026-12-16"
  },
  "paulinejulienfemmepays:2026": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/1/1/5/4/6/9/1115469-pauline-2026-2-0-230-0-345-crop.jpg?v=7765e04726",
@@ -8424,7 +8443,7 @@
   "enriched_at": "2026-12-11"
  },
  "qcc33jetuilelle:1974": {
-  "enriched_at": "2026-12-13"
+  "enriched_at": "2026-12-16"
  },
  "qcc34birdcage:1996": {
   "enriched_at": "2026-12-14"
@@ -8761,6 +8780,9 @@
  "republiquebeauxartsmaledictionmomie": {
   "enriched_at": "2026-12-15"
  },
+ "republiquebeauxartsmaledictionmomie:1998": {
+  "enriched_at": "2026-12-16"
+ },
  "residentevil": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/c7/2d/gq/lu/resi-1200-1200-675-675-crop-000000.jpg?v=8d3221cbed",
   "enriched_at": "2026-11-20",
@@ -8963,7 +8985,7 @@
   "year": 2026
  },
  "royalballetnutcracker": {
-  "enriched_at": "2026-12-13"
+  "enriched_at": "2026-12-16"
  },
  "rroussilculparterre:2025": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/3/3/2/2/5/0/1332250-r-roussil-le-cul-par-terre-0-230-0-345-crop.jpg?v=3e661ce96d",
@@ -8991,7 +9013,7 @@
   "year": 2025
  },
  "ruinescirculairescircularruins:2026": {
-  "enriched_at": "2026-12-13"
+  "enriched_at": "2026-12-16"
  },
  "runner": {
   "enriched_at": "2026-10-21"
@@ -9312,38 +9334,7 @@
   "enriched_at": "2026-11-22"
  },
  "shaunsheepbeastmossybottom": {
-  "backdrop": "https://a.ltrbxd.com/resized/sm/upload/1z/mc/0c/ny/izLG3cxbG89nK75OHyd1zvjR7n8-1200-1200-675-675-crop-000000.jpg?v=a6f303a831",
-  "enriched_at": "2026-09-15",
-  "genres": [
-   "Animation",
-   "Comédie",
-   "Familial",
-   "Aventure"
-  ],
-  "genres_en": [
-   "Animation",
-   "Comedy",
-   "Family",
-   "Adventure"
-  ],
-  "genres_fr": [
-   "Animation",
-   "Comédie",
-   "Familial",
-   "Aventure"
-  ],
-  "i18n_v": 1,
-  "imdb_id": "tt36841161",
-  "letterboxd_url": "https://letterboxd.com/film/shaun-the-sheep-the-beast-of-mossy-bottom/",
-  "overview": "On Halloween Eve at Mossy Bottom Farm, excitement turns to dismay when the clumsy Farmer ruins the pumpkin patch. Shaun tries fixing it with science experiments, but things go wrong when a wild beast appears in the woods.",
-  "overview_en": "On Halloween Eve at Mossy Bottom Farm, excitement turns to dismay when the clumsy Farmer ruins the pumpkin patch. Shaun tries fixing it with science experiments, but things go wrong when a wild beast appears in the woods.",
-  "overview_fr": "On Halloween Eve at Mossy Bottom Farm, excitement turns to dismay when the clumsy Farmer ruins the pumpkin patch. Shaun tries fixing it with science experiments, but things go wrong when a wild beast appears in the woods.",
-  "poster": "https://media.themoviedb.org/t/p/w500/poG8LaprHjz2Ka0c6zCvDrVjEUq.jpg",
-  "runtime": 81,
-  "title_en": "Shaun the Sheep: The Beast of Mossy Bottom",
-  "title_fr": "Shaun the Sheep: The Beast of Mossy Bottom",
-  "tmdb_id": "1477104",
-  "year": 2026
+  "enriched_at": "2026-12-16"
  },
  "shaunsheepbeastmossybottom:2026": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/cr/ee/15/i9/rn7vuYXYM3cCCcgxW2d6fcV8Weh-1200-1200-675-675-crop-000000.jpg?v=cb5d8fde94",
@@ -9638,7 +9629,7 @@
   "year": 1995
  },
  "spidermanbrandnewbrandnewday": {
-  "enriched_at": "2026-12-13"
+  "enriched_at": "2026-12-16"
  },
  "spidermanbrandnewday": {
   "enriched_at": "2026-12-03"
@@ -9673,7 +9664,7 @@
   "year": 1979
  },
  "store:1983": {
-  "enriched_at": "2026-12-13"
+  "enriched_at": "2026-12-16"
  },
  "straykidsworldtourrunitliveviewing": {
   "enriched_at": "2026-11-07"
@@ -9924,6 +9915,14 @@
  "therewillbeblood": {
   "enriched_at": "2026-12-15"
  },
+ "therewillbeblood:2007": {
+  "enriched_at": "2026-12-16",
+  "i18n_v": 1,
+  "imdb_id": "tt0469494",
+  "tmdb_id": "7345",
+  "wikidata_id": "Q244315",
+  "year": 2007
+ },
  "threebillboardsoutsideebbingmissouri": {
   "enriched_at": "2026-10-29"
  },
@@ -10083,13 +10082,9 @@
   "year": 2026
  },
  "trumanshow:1998": {
-  "backdrop": "https://a.ltrbxd.com/resized/sm/upload/z0/rf/dt/5l/truman-show-115-1200-1200-675-675-crop-000000.jpg?v=1047828fc6",
-  "enriched_at": "2026-11-25",
+  "enriched_at": "2026-12-16",
   "i18n_v": 1,
   "imdb_id": "tt0120382",
-  "letterboxd_rating": 4.22,
-  "letterboxd_url": "https://letterboxd.com/film/the-truman-show/",
-  "letterboxd_votes": 5571019,
   "tmdb_id": "37165",
   "wikidata_id": "Q214801",
   "year": 1998
@@ -10479,7 +10474,7 @@
   "enriched_at": "2026-12-15"
  },
  "villeneuveascensiondlegende:2026": {
-  "enriched_at": "2026-12-13"
+  "enriched_at": "2026-12-16"
  },
  "villeneuveriselegend": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/1/3/0/8/9/8/1130898-villeneuve-the-rise-of-a-champion-0-230-0-345-crop.jpg?v=b60386e3f6",
@@ -10843,7 +10838,7 @@
   "year": 2026
  },
  "wildwood": {
-  "enriched_at": "2026-12-13"
+  "enriched_at": "2026-12-16"
  },
  "wildwoodcontreemalefique": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/kz/x8/8m/qv/wildwood-1200-1200-675-675-crop-000000.jpg?v=0ba3318d2e",
@@ -10984,10 +10979,10 @@
   "enriched_at": "2026-10-19"
  },
  "zeroad": {
-  "enriched_at": "2026-12-13"
+  "enriched_at": "2026-12-16"
  },
  "zeroadbirthchrist": {
-  "enriched_at": "2026-12-13"
+  "enriched_at": "2026-12-16"
  },
  "zeroadbirthchristspecialeventpricing": {
   "enriched_at": "2026-12-14"
