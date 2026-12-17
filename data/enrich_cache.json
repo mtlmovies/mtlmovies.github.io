@@ -1833,7 +1833,7 @@
   "year": 2026
  },
  "cameronwinteratcarnegiehall": {
-  "enriched_at": "2026-12-14"
+  "enriched_at": "2026-12-17"
  },
  "cameronwinteratcarnegiehall:2026": {
   "enriched_at": "2026-12-16"
@@ -2588,6 +2588,9 @@
  },
  "cyranobergerac": {
   "enriched_at": "2026-12-16"
+ },
+ "dadatelugu": {
+  "enriched_at": "2026-12-17"
  },
  "dameblanche:2026": {
   "enriched_at": "2026-12-16"
@@ -7195,6 +7198,14 @@
   "title_fr": "NCT 127 5TH TOUR ‘NEO CITY SEOUL - THE REDLINE’ in CINEMAS",
   "tmdb_id": "1740257",
   "year": 2026
+ },
+ "nemesis:1992": {
+  "enriched_at": "2026-12-17",
+  "i18n_v": 1,
+  "imdb_id": "tt0107668",
+  "tmdb_id": "24230",
+  "wikidata_id": "Q1783771",
+  "year": 1992
  },
  "newlovetokyo": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/m5/uz/ge/vt/new%20love%20in%20tokyo-1200-1200-675-675-crop-000000.jpg?v=38636a194c",
