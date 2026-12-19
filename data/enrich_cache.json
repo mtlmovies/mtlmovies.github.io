@@ -538,7 +538,7 @@
   "year": 1930
  },
  "angrybirds3film": {
-  "enriched_at": "2026-12-16"
+  "enriched_at": "2026-12-19"
  },
  "angrybirdsfilm3": {
   "enriched_at": "2026-12-17"
@@ -1839,7 +1839,7 @@
   "enriched_at": "2026-12-17"
  },
  "cameronwinteratcarnegiehall:2026": {
-  "enriched_at": "2026-12-16"
+  "enriched_at": "2026-12-19"
  },
  "canneslions2026internationalfestivalcreativity:2026": {
   "enriched_at": "2026-12-17"
@@ -2215,7 +2215,7 @@
   "enriched_at": "2026-11-05"
  },
  "cinemaparadisocoupscoeurequipe:1988": {
-  "enriched_at": "2026-12-16"
+  "enriched_at": "2026-12-19"
  },
  "cinemaparadisostaffpicks:1988": {
   "enriched_at": "2026-12-05"
@@ -2590,13 +2590,13 @@
   "year": 1997
  },
  "cyranobergerac": {
-  "enriched_at": "2026-12-16"
+  "enriched_at": "2026-12-19"
  },
  "dadatelugu": {
   "enriched_at": "2026-12-17"
  },
  "dameblanche:2026": {
-  "enriched_at": "2026-12-16"
+  "enriched_at": "2026-12-19"
  },
  "danemarkilesferoeroyaumebonheur": {
   "enriched_at": "2026-12-08"
@@ -2715,7 +2715,7 @@
   "enriched_at": "2026-12-15"
  },
  "deer:2026": {
-  "enriched_at": "2026-12-16"
+  "enriched_at": "2026-12-19"
  },
  "delivrenousmal": {
   "enriched_at": "2026-11-17"
@@ -3037,7 +3037,7 @@
   "enriched_at": "2026-11-17"
  },
  "dunepremierepartie:2021": {
-  "enriched_at": "2026-12-16"
+  "enriched_at": "2026-12-19"
  },
  "dunetroisiemepartie:2026": {
   "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/0/5/7/4/6/1/tmdb/fgISFNlz8ZBplHa5cNXDsPe6VYK-1200-1200-675-675-crop-000000.jpg?v=36c20f30db",
@@ -3425,7 +3425,7 @@
   "enriched_at": "2026-10-14"
  },
  "festivalpleinecransoireedouverture": {
-  "enriched_at": "2026-12-16"
+  "enriched_at": "2026-12-19"
  },
  "festivalsatellitesprogram1:2026": {
   "enriched_at": "2026-09-24"
@@ -3471,10 +3471,10 @@
   "year": 2026
  },
  "fforfake": {
-  "enriched_at": "2026-12-16"
+  "enriched_at": "2026-12-19"
  },
  "filfilmcorset:2026": {
-  "enriched_at": "2026-12-16"
+  "enriched_at": "2026-12-19"
  },
  "filfilmjusteillusion:2026": {
   "enriched_at": "2026-09-27"
@@ -3518,7 +3518,7 @@
   "enriched_at": "2026-12-15"
  },
  "fillesroy:1962": {
-  "enriched_at": "2026-12-16"
+  "enriched_at": "2026-12-19"
  },
  "filmlegojourneefamiliale": {
   "enriched_at": "2026-11-14"
@@ -3770,7 +3770,7 @@
   "enriched_at": "2026-12-05"
  },
  "franchirseuilthroughthreshold": {
-  "enriched_at": "2026-12-16"
+  "enriched_at": "2026-12-19"
  },
  "francoise:2026": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/3/6/0/3/7/6/1360376-francoise-2026-0-230-0-345-crop.jpg?v=977cb6f189",
@@ -4527,7 +4527,12 @@
   "enriched_at": "2026-10-29"
  },
  "her:2013": {
-  "enriched_at": "2026-12-16"
+  "enriched_at": "2026-12-19",
+  "i18n_v": 1,
+  "imdb_id": "tt1798709",
+  "tmdb_id": "152601",
+  "wikidata_id": "Q788822",
+  "year": 2013
  },
  "heritiers": {
   "enriched_at": "2026-11-01"
@@ -4897,7 +4902,7 @@
   "year": 1983
  },
  "hungergamesleversoleilsurmoisson": {
-  "enriched_at": "2026-12-16"
+  "enriched_at": "2026-12-19"
  },
  "hungergamessunrisereaping": {
   "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/1/8/2/6/9/2/tmdb/5h9vKBzB6iOde9k6rGpLJ4hyIdm-1200-1200-675-675-crop-000000.jpg?v=530ad16b20",
@@ -4987,7 +4992,7 @@
   "year": 2010
  },
  "indemysteresgange": {
-  "enriched_at": "2026-12-16"
+  "enriched_at": "2026-12-19"
  },
  "influencerproject": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/5/1/7/5/9/4/1517594-the-influencer-project-0-230-0-345-crop.jpg?v=0e25ee66fe",
@@ -5260,7 +5265,7 @@
   "year": 2025
  },
  "intimatelighting": {
-  "enriched_at": "2026-12-16"
+  "enriched_at": "2026-12-19"
  },
  "inuguiniq:2026": {
   "enriched_at": "2026-12-17"
@@ -5630,7 +5635,7 @@
   "year": 1971
  },
  "josephine:2026": {
-  "enriched_at": "2026-12-16"
+  "enriched_at": "2026-12-19"
  },
  "jouet": {
   "enriched_at": "2026-12-08"
@@ -6227,7 +6232,7 @@
   "enriched_at": "2026-10-27"
  },
  "lovesblonde": {
-  "enriched_at": "2026-12-16"
+  "enriched_at": "2026-12-19"
  },
  "luisa:2025": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/3/7/3/9/6/1/1373961-luisa-2025-1-0-230-0-345-crop.jpg?v=97c1290d42",
@@ -6582,7 +6587,7 @@
   "enriched_at": "2026-12-17"
  },
  "marketalazarova": {
-  "enriched_at": "2026-12-16"
+  "enriched_at": "2026-12-19"
  },
  "marquercongo:2026": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/6/0/9/3/5/1/1609351-goal-striking-congo-0-230-0-345-crop.jpg?v=a943cdb00e",
@@ -6742,7 +6747,7 @@
   "year": 1969
  },
  "mesdamesmessieursbrianmulroney:2026": {
-  "enriched_at": "2026-12-16"
+  "enriched_at": "2026-12-19"
  },
  "messylegends:2025": {
   "enriched_at": "2026-11-28"
@@ -7154,7 +7159,7 @@
   "enriched_at": "2026-12-13"
  },
  "nausicaavalleywind:1984": {
-  "enriched_at": "2026-12-16"
+  "enriched_at": "2026-12-19"
  },
  "naza": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/4g/94/d6/gn/qkuEfYYOZTW6ymbZMeyJeYQaMd7-1200-1200-675-675-crop-000000.jpg?v=48df2c0386",
@@ -7403,13 +7408,9 @@
   "year": null
  },
  "nuisancebear:2026": {
-  "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/4/6/4/2/6/3/tmdb/hqDiQteXWMoyezEmbPy0nRYdUST-1200-1200-675-675-crop-000000.jpg?v=cc004ee045",
-  "enriched_at": "2026-11-28",
+  "enriched_at": "2026-12-19",
   "i18n_v": 1,
   "imdb_id": "tt39150922",
-  "letterboxd_rating": 3.7,
-  "letterboxd_url": "https://letterboxd.com/film/nuisance-bear-2026/",
-  "letterboxd_votes": 2843,
   "tmdb_id": "1595210",
   "wikidata_id": "Q137384588",
   "year": null
@@ -7505,7 +7506,7 @@
   "year": 2026
  },
  "ombiliclimbeslimbo:2026": {
-  "enriched_at": "2026-12-16"
+  "enriched_at": "2026-12-19"
  },
  "omchapter1udhirambloodwood": {
   "enriched_at": "2026-11-30"
@@ -7669,7 +7670,7 @@
   "enriched_at": "2026-11-08"
  },
  "oviolentenuit2": {
-  "enriched_at": "2026-12-16"
+  "enriched_at": "2026-12-19"
  },
  "ozzyblacksabbathbacktobeginning": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/3/9/1/5/3/4/1391534-back-to-the-beginning-ozzys-final-bow-0-230-0-345-crop.jpg?v=da2c0c6e1b",
@@ -7815,7 +7816,7 @@
   "year": 1976
  },
  "partagesensiblepartitionperceptible:2026": {
-  "enriched_at": "2026-12-16"
+  "enriched_at": "2026-12-19"
  },
  "parthasard": {
   "enriched_at": "2026-10-04"
@@ -8400,7 +8401,7 @@
   "year": 2020
  },
  "preludefuguesgrivebois": {
-  "enriched_at": "2026-12-16"
+  "enriched_at": "2026-12-19"
  },
  "preludefuguesgrivebois:2026": {
   "enriched_at": "2026-12-14"
@@ -8500,7 +8501,7 @@
   "enriched_at": "2026-12-11"
  },
  "qcc33jetuilelle:1974": {
-  "enriched_at": "2026-12-16"
+  "enriched_at": "2026-12-19"
  },
  "qcc34birdcage:1996": {
   "enriched_at": "2026-12-17"
@@ -9050,7 +9051,7 @@
   "year": 2026
  },
  "royalballetnutcracker": {
-  "enriched_at": "2026-12-16"
+  "enriched_at": "2026-12-19"
  },
  "rroussilculparterre:2025": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/3/3/2/2/5/0/1332250-r-roussil-le-cul-par-terre-0-230-0-345-crop.jpg?v=3e661ce96d",
@@ -9078,7 +9079,7 @@
   "year": 2025
  },
  "ruinescirculairescircularruins:2026": {
-  "enriched_at": "2026-12-16"
+  "enriched_at": "2026-12-19"
  },
  "runner": {
   "enriched_at": "2026-10-21"
@@ -9399,7 +9400,7 @@
   "enriched_at": "2026-11-22"
  },
  "shaunsheepbeastmossybottom": {
-  "enriched_at": "2026-12-16"
+  "enriched_at": "2026-12-19"
  },
  "shaunsheepbeastmossybottom:2026": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/cr/ee/15/i9/rn7vuYXYM3cCCcgxW2d6fcV8Weh-1200-1200-675-675-crop-000000.jpg?v=cb5d8fde94",
@@ -9700,7 +9701,7 @@
   "year": 1995
  },
  "spidermanbrandnewbrandnewday": {
-  "enriched_at": "2026-12-16"
+  "enriched_at": "2026-12-19"
  },
  "spidermanbrandnewday": {
   "enriched_at": "2026-12-03"
@@ -9735,7 +9736,7 @@
   "year": 1979
  },
  "store:1983": {
-  "enriched_at": "2026-12-16"
+  "enriched_at": "2026-12-19"
  },
  "straykidsworldtourrunitliveviewing": {
   "enriched_at": "2026-11-07"
@@ -10562,7 +10563,7 @@
   "enriched_at": "2026-12-16"
  },
  "villeneuveascensiondlegende:2026": {
-  "enriched_at": "2026-12-16"
+  "enriched_at": "2026-12-19"
  },
  "villeneuveriselegend": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/1/3/0/8/9/8/1130898-villeneuve-the-rise-of-a-champion-0-230-0-345-crop.jpg?v=b60386e3f6",
@@ -10926,7 +10927,7 @@
   "year": 2026
  },
  "wildwood": {
-  "enriched_at": "2026-12-16"
+  "enriched_at": "2026-12-19"
  },
  "wildwoodcontreemalefique": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/kz/x8/8m/qv/wildwood-1200-1200-675-675-crop-000000.jpg?v=0ba3318d2e",
@@ -11067,10 +11068,10 @@
   "enriched_at": "2026-10-19"
  },
  "zeroad": {
-  "enriched_at": "2026-12-16"
+  "enriched_at": "2026-12-19"
  },
  "zeroadbirthchrist": {
-  "enriched_at": "2026-12-16"
+  "enriched_at": "2026-12-19"
  },
  "zeroadbirthchristspecialeventpricing": {
   "enriched_at": "2026-12-17"
