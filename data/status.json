@@ -1,59 +1,59 @@
 {
- "generated_at": "2026-12-19T15:28:07+00:00",
+ "generated_at": "2026-12-20T15:10:51+00:00",
  "counts": {
-  "movies": 214,
+  "movies": 218,
   "venues": 26,
-  "showtimes": 7586
+  "showtimes": 6876
  },
  "sources": [
   {
    "source": "cinemacinema",
    "ok": true,
-   "screenings": 304,
+   "screenings": 262,
    "venues": 3,
-   "seconds": 31.3
+   "seconds": 36.6
   },
   {
    "source": "cinemamoderne",
    "ok": true,
-   "screenings": 74,
+   "screenings": 68,
    "venues": 1,
-   "seconds": 45.0
+   "seconds": 69.5
   },
   {
    "source": "ticketacces",
    "ok": true,
-   "screenings": 52,
+   "screenings": 47,
    "venues": 2,
-   "seconds": 26.2
+   "seconds": 41.4
   },
   {
    "source": "cineplex",
    "ok": true,
-   "screenings": 4775,
+   "screenings": 4405,
    "venues": 11,
-   "seconds": 62.0
+   "seconds": 66.1
   },
   {
    "source": "cinestarz",
    "ok": true,
-   "screenings": 2187,
+   "screenings": 1895,
    "venues": 7,
-   "seconds": 16.3
+   "seconds": 25.9
   },
   {
    "source": "guzzo",
    "ok": true,
    "screenings": 30,
    "venues": 1,
-   "seconds": 1.1
+   "seconds": 1.9
   },
   {
    "source": "cinematheque",
    "ok": true,
-   "screenings": 164,
+   "screenings": 169,
    "venues": 1,
-   "seconds": 100.0
+   "seconds": 111.7
   },
   {
    "source": "outremont",
@@ -61,7 +61,7 @@
    "screenings": 0,
    "venues": 0,
    "error": "RuntimeError: 6 cinema events listed, none with a start time. Their programme publishes dates only, and the start times are held in a Tuxedo box office with no publicly readable source (Firebase RTDB denies every path even to an anonymous session; Firestore is disabled; no sitemap or feed).",
-   "seconds": 4.0
+   "seconds": 4.1
   }
  ]
 }
