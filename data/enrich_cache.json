@@ -84,7 +84,7 @@
   "year": 1977
  },
  "2poucesenhautcarte": {
-  "enriched_at": "2026-12-18"
+  "enriched_at": "2026-12-21"
  },
  "3princessespourroland": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/5/3/8/2/6/9/538269-trois-princesses-pour-roland-0-230-0-345-crop.jpg?v=b635141e32",
@@ -719,7 +719,7 @@
   "enriched_at": "2026-10-25"
  },
  "athimanoharammalayalam": {
-  "enriched_at": "2026-12-18"
+  "enriched_at": "2026-12-21"
  },
  "atwork:2026": {
   "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/3/0/9/5/5/9/tmdb/xzY5ZwVZSMMn111DhNcQs2M3J9Q-1200-1200-675-675-crop-000000.jpg?v=56a3b13153",
@@ -1654,6 +1654,14 @@
   "tmdb_id": "63418",
   "year": 1984
  },
+ "braves:2026": {
+  "enriched_at": "2026-12-21",
+  "i18n_v": 1,
+  "imdb_id": "tt39328391",
+  "tmdb_id": "1437981",
+  "wikidata_id": "Q138793955",
+  "year": 2026
+ },
  "bridgesmadisoncounty:1995": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/5z/hx/37/14/bridges-1200-1200-675-675-crop-000000.jpg?v=a6157228df",
   "enriched_at": "2026-09-30",
@@ -1701,6 +1709,9 @@
  },
  "btsworldtourarirangbuenosairesliveviewing": {
   "enriched_at": "2026-10-24"
+ },
+ "btsworldtourarirangjakartaliveviewing": {
+  "enriched_at": "2026-12-21"
  },
  "btsworldtourarirangkaohsiungliveviewing": {
   "enriched_at": "2026-11-21"
@@ -2586,7 +2597,7 @@
   "enriched_at": "2026-12-14"
  },
  "crzycinetricot": {
-  "enriched_at": "2026-12-18"
+  "enriched_at": "2026-12-21"
  },
  "cubestaffpicks:1997": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/qh/eo/9w/nr/cube2-1200-1200-675-675-crop-000000.jpg?v=80dd7d28dc",
@@ -2707,6 +2718,14 @@
   "wikidata_id": "Q133885802",
   "year": 2026
  },
+ "debut:2026": {
+  "enriched_at": "2026-12-21",
+  "i18n_v": 1,
+  "imdb_id": "tt34718200",
+  "tmdb_id": "1391239",
+  "wikidata_id": "Q133885802",
+  "year": 2026
+ },
  "declinempireamericain": {
   "enriched_at": "2026-10-22"
  },
@@ -2730,6 +2749,14 @@
  },
  "delivrenousmal": {
   "enriched_at": "2026-11-17"
+ },
+ "demainjetombeamoureux:2026": {
+  "enriched_at": "2026-12-21",
+  "i18n_v": 1,
+  "imdb_id": "tt38970702",
+  "tmdb_id": "1306291",
+  "wikidata_id": "Q138009165",
+  "year": 2027
  },
  "derenmenkenschneemann": {
   "enriched_at": "2026-10-03"
@@ -2757,7 +2784,7 @@
   "enriched_at": "2026-11-02"
  },
  "deuxoutroischosesquejesaisdelle": {
-  "enriched_at": "2026-12-18"
+  "enriched_at": "2026-12-21"
  },
  "deuxoutroischosesquejesaisdelle:1967": {
   "enriched_at": "2026-12-16",
@@ -2998,7 +3025,7 @@
   "year": 2022
  },
  "dreams:1990": {
-  "enriched_at": "2026-12-18"
+  "enriched_at": "2026-12-21"
  },
  "drishyamconclusion": {
   "enriched_at": "2026-10-21"
@@ -3296,7 +3323,7 @@
   "enriched_at": "2026-12-15"
  },
  "everyyoungman:1963": {
-  "enriched_at": "2026-12-18"
+  "enriched_at": "2026-12-21"
  },
  "exerciceetat": {
   "enriched_at": "2026-12-20"
@@ -3746,6 +3773,9 @@
   "tmdb_id": "1400336",
   "wikidata_id": "Q135713425",
   "year": 2026
+ },
+ "fonduaunoirmariemadeleine:2026": {
+  "enriched_at": "2026-12-21"
  },
  "forfewdollarsmore:1965": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/9k/y1/6f/j7/8tbWZYvniZcjFZEX4XiCjrbHgl4-1200-1200-675-675-crop-000000.jpg?v=63cce732f7",
@@ -4748,13 +4778,9 @@
   "year": 2006
  },
  "holofiction": {
-  "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/3/9/3/0/6/8/tmdb/qc44GBZn2D1WbLjDLD19aI69K4r-1200-1200-675-675-crop-000000.jpg?v=1a3404b878",
-  "enriched_at": "2026-11-30",
+  "enriched_at": "2026-12-21",
   "i18n_v": 1,
   "imdb_id": "tt33008332",
-  "letterboxd_rating": 3.45,
-  "letterboxd_url": "https://letterboxd.com/film/holofiction/",
-  "letterboxd_votes": 276,
   "tmdb_id": "1517114",
   "wikidata_id": "Q140374122",
   "year": 2025
@@ -4961,7 +4987,7 @@
   "enriched_at": "2026-12-15"
  },
  "ilylongtempsquejetaime:1989": {
-  "enriched_at": "2026-12-18"
+  "enriched_at": "2026-12-21"
  },
  "ima": {
   "enriched_at": "2026-12-13"
@@ -5037,10 +5063,10 @@
   "enriched_at": "2026-10-06"
  },
  "infonieinachevee": {
-  "enriched_at": "2026-12-18"
+  "enriched_at": "2026-12-21"
  },
  "inherentvice": {
-  "enriched_at": "2026-12-18"
+  "enriched_at": "2026-12-21"
  },
  "inherentvice:2014": {
   "enriched_at": "2026-12-18",
@@ -5422,7 +5448,7 @@
   "year": 2026
  },
  "ivredamour:2002": {
-  "enriched_at": "2026-12-18"
+  "enriched_at": "2026-12-21"
  },
  "iwantyoursex": {
   "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/1/7/0/9/5/4/tmdb/qNZm0m1WWjYx8UVyrEkEwN4dgyl-1200-1200-675-675-crop-000000.jpg?v=ad8344b874",
@@ -5682,10 +5708,10 @@
   "enriched_at": "2026-10-20"
  },
  "jumanjienmondeouvert": {
-  "enriched_at": "2026-12-18"
+  "enriched_at": "2026-12-21"
  },
  "jumanjiopenworld": {
-  "enriched_at": "2026-12-18"
+  "enriched_at": "2026-12-21"
  },
  "jurassicpark": {
   "enriched_at": "2026-09-30"
@@ -5830,7 +5856,7 @@
   "year": 2025
  },
  "king": {
-  "enriched_at": "2026-12-18"
+  "enriched_at": "2026-12-21"
  },
  "klarasoleil": {
   "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/7/7/2/2/4/2/tmdb/wxggaclXGNdO0U8u8zd8Vn0A5lV-1200-1200-675-675-crop-000000.jpg?v=57f4dd0791",
@@ -6143,7 +6169,7 @@
   "enriched_at": "2026-11-16"
  },
  "licoricepizza": {
-  "enriched_at": "2026-12-18"
+  "enriched_at": "2026-12-21"
  },
  "lifejorgeluisborges:2026": {
   "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/6/0/2/6/2/5/tmdb/njAKIRAbuteJmFR4Spi4eZreIpF-1200-1200-675-675-crop-000000.jpg?v=f46c18ad7f",
@@ -6797,7 +6823,7 @@
   "enriched_at": "2026-12-20"
  },
  "minutile": {
-  "enriched_at": "2026-12-18"
+  "enriched_at": "2026-12-21"
  },
  "mirror": {
   "enriched_at": "2026-10-21"
@@ -7044,7 +7070,7 @@
   "year": 1992
  },
  "murderingdevil": {
-  "enriched_at": "2026-12-18"
+  "enriched_at": "2026-12-21"
  },
  "murmures": {
   "enriched_at": "2026-10-27"
@@ -7910,7 +7936,7 @@
   "enriched_at": "2026-12-14"
  },
  "patrie": {
-  "enriched_at": "2026-12-18"
+  "enriched_at": "2026-12-21"
  },
  "patrie:2026": {
   "enriched_at": "2026-12-16"
@@ -8066,7 +8092,7 @@
   "enriched_at": "2026-10-04"
  },
  "petitesmarguerites": {
-  "enriched_at": "2026-12-18"
+  "enriched_at": "2026-12-21"
  },
  "petitevieux": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/0/8/1/7/1/2/1081712-blue-sky-jo-0-230-0-345-crop.jpg?v=9dc98a6baf",
@@ -8146,7 +8172,7 @@
   "enriched_at": "2026-11-03"
  },
  "phantomthread": {
-  "enriched_at": "2026-12-18"
+  "enriched_at": "2026-12-21"
  },
  "philadelphiastory:1940": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/fb/5g/0b/qp/the-philadelphia-story-1200-1200-675-675-crop-000000.jpg?v=0700316506",
@@ -8521,7 +8547,7 @@
   "enriched_at": "2026-12-20"
  },
  "qcc35comebackto5dimejimmydeanjimmydean:1982": {
-  "enriched_at": "2026-12-18"
+  "enriched_at": "2026-12-21"
  },
  "qccunzipped:1995": {
   "enriched_at": "2026-10-16"
@@ -8530,7 +8556,7 @@
   "enriched_at": "2026-09-24"
  },
  "quarantaine": {
-  "enriched_at": "2026-12-18"
+  "enriched_at": "2026-12-21"
  },
  "quebeccourtsmetragesdanscourse:2026": {
   "enriched_at": "2026-12-11"
@@ -9005,7 +9031,7 @@
   "year": 2026
  },
  "rondecrime:1958": {
-  "enriched_at": "2026-12-18"
+  "enriched_at": "2026-12-21"
  },
  "room:2003": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/ay/jb/b5/xa/the-room-1200-1200-675-675-crop-000000.jpg?v=b2e17b62e4",
@@ -9032,7 +9058,7 @@
   "year": 2020
  },
  "rose:2026": {
-  "enriched_at": "2026-12-18"
+  "enriched_at": "2026-12-21"
  },
  "rosenevada:2025": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/p8/5h/ju/vb/xKeYArWgmP7oEyDxsz7aK9fETm-1200-1200-675-675-crop-000000.jpg?v=029e71e047",
@@ -9818,7 +9844,7 @@
   "year": 1953
  },
  "sunrisesongtwohumans": {
-  "enriched_at": "2026-12-18"
+  "enriched_at": "2026-12-21"
  },
  "supergirl": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/3o/6q/to/c2/supergirl-1200-1200-675-675-crop-000000.jpg?v=2f313fc514",
@@ -10100,7 +10126,7 @@
   "enriched_at": "2026-11-17"
  },
  "trainsetroitementsurveilles": {
-  "enriched_at": "2026-12-18"
+  "enriched_at": "2026-12-21"
  },
  "trainspotting30th:1996": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/jq/84/k3/al/trainspotting-55-1200-1200-675-675-crop-000000.jpg?v=c019cea1ec",
@@ -10577,7 +10603,7 @@
   "enriched_at": "2026-10-20"
  },
  "villageenchante": {
-  "enriched_at": "2026-12-18"
+  "enriched_at": "2026-12-21"
  },
  "villageenchante:2016": {
   "enriched_at": "2026-12-19"
