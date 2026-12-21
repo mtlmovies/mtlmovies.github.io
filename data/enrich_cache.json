@@ -3230,6 +3230,9 @@
  "entretienavecanneclairepoirier:2003": {
   "enriched_at": "2026-12-20"
  },
+ "enysmen": {
+  "enriched_at": "2026-12-21"
+ },
  "escondites:2026": {
   "enriched_at": "2026-12-16"
  },
@@ -5028,6 +5031,9 @@
   "tmdb_id": "46738",
   "year": 2010
  },
+ "incinerateurcadavres": {
+  "enriched_at": "2026-12-21"
+ },
  "indemysteresgange": {
   "enriched_at": "2026-12-19"
  },
@@ -6206,6 +6212,9 @@
   "tmdb_id": "1388805",
   "wikidata_id": "Q140930504",
   "year": 2026
+ },
+ "lionslove": {
+  "enriched_at": "2026-12-21"
  },
  "littleprincepetitsmodernes:2015": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/wm/dh/a8/sq/the-little-prince-1200-1200-675-675-crop-000000.jpg?v=189674e838",
@@ -9392,6 +9401,9 @@
   "wikidata_id": "Q643263",
   "year": 1995
  },
+ "septiles72archivesmondeordinaire": {
+  "enriched_at": "2026-12-21"
+ },
  "sevenpsychopaths": {
   "enriched_at": "2026-10-25"
  },
@@ -9506,7 +9518,7 @@
   "year": 1940
  },
  "shopmainstreet": {
-  "enriched_at": "2026-12-18"
+  "enriched_at": "2026-12-21"
  },
  "sickling": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/2/7/0/0/5/5/270055-hammer-and-sickle-0-230-0-345-crop.jpg?v=3c792f0faf",
@@ -10200,7 +10212,7 @@
   "year": 2026
  },
  "transportfromparadise": {
-  "enriched_at": "2026-12-18"
+  "enriched_at": "2026-12-21"
  },
  "trumanshow:1998": {
   "enriched_at": "2026-12-16",
