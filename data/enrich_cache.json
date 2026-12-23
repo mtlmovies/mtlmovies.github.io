@@ -2774,7 +2774,7 @@
   "enriched_at": "2026-10-03"
  },
  "derive": {
-  "enriched_at": "2026-12-20"
+  "enriched_at": "2026-12-23"
  },
  "dernierpickpocketnewyork": {
   "enriched_at": "2026-11-18"
@@ -9996,7 +9996,7 @@
   "year": 2015
  },
  "tantquilyauraglace": {
-  "enriched_at": "2026-12-20"
+  "enriched_at": "2026-12-23"
  },
  "tantquilyauraglace:2026": {
   "enriched_at": "2026-12-23"
@@ -11069,7 +11069,7 @@
   "year": 1965
  },
  "wolfhouse": {
-  "enriched_at": "2026-12-20"
+  "enriched_at": "2026-12-23"
  },
  "wrong:2012": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/0c/ie/fz/9l/wrong-1200-1200-675-675-crop-000000.jpg?v=648ff8ca5f",
@@ -11100,6 +11100,14 @@
  },
  "wutheringheights:2011": {
   "enriched_at": "2026-12-13"
+ },
+ "yallaparkour:2024": {
+  "enriched_at": "2026-12-23",
+  "i18n_v": 1,
+  "imdb_id": "tt12402876",
+  "tmdb_id": "1370210",
+  "wikidata_id": "Q131802622",
+  "year": 2024
  },
  "yehpremmolliya": {
   "enriched_at": "2026-12-02"
