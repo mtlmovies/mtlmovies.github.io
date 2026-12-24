@@ -730,7 +730,7 @@
   "enriched_at": "2026-12-22"
  },
  "athimanoharammalayalam": {
-  "enriched_at": "2026-12-21"
+  "enriched_at": "2026-12-24"
  },
  "athimanoharammalayalamengsub": {
   "enriched_at": "2026-12-22"
@@ -1725,7 +1725,7 @@
   "enriched_at": "2026-10-24"
  },
  "btsworldtourarirangjakartaliveviewing": {
-  "enriched_at": "2026-12-21"
+  "enriched_at": "2026-12-24"
  },
  "btsworldtourarirangkaohsiungliveviewing": {
   "enriched_at": "2026-11-21"
@@ -2609,7 +2609,7 @@
   "enriched_at": "2026-12-14"
  },
  "crzycinetricot": {
-  "enriched_at": "2026-12-21"
+  "enriched_at": "2026-12-24"
  },
  "cubestaffpicks:1997": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/qh/eo/9w/nr/cube2-1200-1200-675-675-crop-000000.jpg?v=80dd7d28dc",
@@ -3037,7 +3037,7 @@
   "year": 2022
  },
  "dreams:1990": {
-  "enriched_at": "2026-12-21"
+  "enriched_at": "2026-12-24"
  },
  "drishyamconclusion": {
   "enriched_at": "2026-10-21"
@@ -3243,7 +3243,7 @@
   "enriched_at": "2026-12-23"
  },
  "enysmen": {
-  "enriched_at": "2026-12-21"
+  "enriched_at": "2026-12-24"
  },
  "escondites:2026": {
   "enriched_at": "2026-12-16"
@@ -3338,7 +3338,7 @@
   "enriched_at": "2026-12-15"
  },
  "everyyoungman:1963": {
-  "enriched_at": "2026-12-21"
+  "enriched_at": "2026-12-24"
  },
  "exerciceetat": {
   "enriched_at": "2026-12-20"
@@ -3798,7 +3798,7 @@
   "year": 2026
  },
  "fonduaunoirmariemadeleine:2026": {
-  "enriched_at": "2026-12-21"
+  "enriched_at": "2026-12-24"
  },
  "forfewdollarsmore:1965": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/9k/y1/6f/j7/8tbWZYvniZcjFZEX4XiCjrbHgl4-1200-1200-675-675-crop-000000.jpg?v=63cce732f7",
@@ -4987,13 +4987,9 @@
   "enriched_at": "2026-12-05"
  },
  "ikiru": {
-  "backdrop": "https://a.ltrbxd.com/resized/sm/upload/vu/yu/kb/yl/ikiru-1200-1200-675-675-crop-000000.jpg?v=a90d9b56b4",
-  "enriched_at": "2026-12-03",
+  "enriched_at": "2026-12-24",
   "i18n_v": 1,
   "imdb_id": "tt0044741",
-  "letterboxd_rating": 4.52,
-  "letterboxd_url": "https://letterboxd.com/film/ikiru/",
-  "letterboxd_votes": 221618,
   "tmdb_id": "3782",
   "wikidata_id": "Q152105",
   "year": 1952
@@ -5014,7 +5010,7 @@
   "enriched_at": "2026-12-15"
  },
  "ilylongtempsquejetaime:1989": {
-  "enriched_at": "2026-12-21"
+  "enriched_at": "2026-12-24"
  },
  "ima": {
   "enriched_at": "2026-12-13"
@@ -5056,7 +5052,7 @@
   "year": 2010
  },
  "incinerateurcadavres": {
-  "enriched_at": "2026-12-21"
+  "enriched_at": "2026-12-24"
  },
  "indemysteresgange": {
   "enriched_at": "2026-12-22"
@@ -5094,6 +5090,9 @@
  },
  "infonieinachevee": {
   "enriched_at": "2026-12-21"
+ },
+ "infonieinachevee:1974": {
+  "enriched_at": "2026-12-24"
  },
  "inherentvice": {
   "enriched_at": "2026-12-21"
@@ -5474,7 +5473,7 @@
   "year": 2026
  },
  "ivredamour:2002": {
-  "enriched_at": "2026-12-21"
+  "enriched_at": "2026-12-24"
  },
  "iwantyoursex": {
   "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/1/7/0/9/5/4/tmdb/qNZm0m1WWjYx8UVyrEkEwN4dgyl-1200-1200-675-675-crop-000000.jpg?v=ad8344b874",
@@ -5734,10 +5733,15 @@
   "enriched_at": "2026-10-20"
  },
  "jumanjienmondeouvert": {
-  "enriched_at": "2026-12-21"
+  "enriched_at": "2026-12-24"
  },
  "jumanjiopenworld": {
-  "enriched_at": "2026-12-21"
+  "enriched_at": "2026-12-24",
+  "i18n_v": 1,
+  "imdb_id": "tt26735127",
+  "tmdb_id": "1260649",
+  "wikidata_id": "Q136766457",
+  "year": 2026
  },
  "jurassicpark": {
   "enriched_at": "2026-09-30"
@@ -5882,7 +5886,7 @@
   "year": 2025
  },
  "king": {
-  "enriched_at": "2026-12-21"
+  "enriched_at": "2026-12-24"
  },
  "kinghindi": {
   "enriched_at": "2026-12-22"
@@ -6200,6 +6204,14 @@
  "licoricepizza": {
   "enriched_at": "2026-12-21"
  },
+ "licoricepizza:2021": {
+  "enriched_at": "2026-12-24",
+  "i18n_v": 1,
+  "imdb_id": "tt11271038",
+  "tmdb_id": "718032",
+  "wikidata_id": "Q102036245",
+  "year": 2021
+ },
  "lifejorgeluisborges:2026": {
   "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/6/0/2/6/2/5/tmdb/njAKIRAbuteJmFR4Spi4eZreIpF-1200-1200-675-675-crop-000000.jpg?v=f46c18ad7f",
   "enriched_at": "2026-12-07",
@@ -6237,7 +6249,7 @@
   "year": 2026
  },
  "lionslove": {
-  "enriched_at": "2026-12-21"
+  "enriched_at": "2026-12-24"
  },
  "littleprincepetitsmodernes:2015": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/wm/dh/a8/sq/the-little-prince-1200-1200-675-675-crop-000000.jpg?v=189674e838",
@@ -6252,13 +6264,9 @@
   "year": 2015
  },
  "littlewomen:2019": {
-  "backdrop": "https://a.ltrbxd.com/resized/sm/upload/st/1k/ed/14/little-women-2019-1200-1200-675-675-crop-000000.jpg?v=1a09e3ffd2",
-  "enriched_at": "2026-12-03",
+  "enriched_at": "2026-12-24",
   "i18n_v": 1,
   "imdb_id": "tt3281548",
-  "letterboxd_rating": 4.2,
-  "letterboxd_url": "https://letterboxd.com/film/little-women-2019/",
-  "letterboxd_votes": 3160102,
   "tmdb_id": "331482",
   "wikidata_id": "Q56881140",
   "year": 2020
@@ -6824,6 +6832,14 @@
  "messylegends:2025": {
   "enriched_at": "2026-11-28"
  },
+ "metropolis100e:1927": {
+  "enriched_at": "2026-12-24",
+  "i18n_v": 1,
+  "imdb_id": "tt0017136",
+  "tmdb_id": "19",
+  "wikidata_id": "Q151599",
+  "year": 1927
+ },
  "miaecolemonstres": {
   "enriched_at": "2026-11-06"
  },
@@ -6855,7 +6871,7 @@
   "enriched_at": "2026-12-23"
  },
  "minutile": {
-  "enriched_at": "2026-12-21"
+  "enriched_at": "2026-12-24"
  },
  "mirror": {
   "enriched_at": "2026-10-21"
@@ -7105,7 +7121,7 @@
   "year": 1992
  },
  "murderingdevil": {
-  "enriched_at": "2026-12-21"
+  "enriched_at": "2026-12-24"
  },
  "murmures": {
   "enriched_at": "2026-10-27"
@@ -7631,6 +7647,14 @@
   "wikidata_id": "Q117085614",
   "year": 2025
  },
+ "onebattleafteranother:2025": {
+  "enriched_at": "2026-12-24",
+  "i18n_v": 1,
+  "imdb_id": "tt30144839",
+  "tmdb_id": "1054867",
+  "wikidata_id": "Q117085614",
+  "year": 2025
+ },
  "onenightonly": {
   "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/3/1/1/6/7/7/tmdb/mfgNUnFB25BNIwe9iPJ17cUN64S-1200-1200-675-675-crop-000000.jpg?v=7297a64765",
   "enriched_at": "2026-09-09",
@@ -8123,7 +8147,7 @@
   "enriched_at": "2026-10-04"
  },
  "petitesmarguerites": {
-  "enriched_at": "2026-12-21"
+  "enriched_at": "2026-12-24"
  },
  "petitevieux": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/0/8/1/7/1/2/1081712-blue-sky-jo-0-230-0-345-crop.jpg?v=9dc98a6baf",
@@ -8586,7 +8610,7 @@
   "enriched_at": "2026-12-23"
  },
  "qcc35comebackto5dimejimmydeanjimmydean:1982": {
-  "enriched_at": "2026-12-21"
+  "enriched_at": "2026-12-24"
  },
  "qccunzipped:1995": {
   "enriched_at": "2026-10-16"
@@ -8595,7 +8619,7 @@
   "enriched_at": "2026-09-24"
  },
  "quarantaine": {
-  "enriched_at": "2026-12-21"
+  "enriched_at": "2026-12-24"
  },
  "quebeccourtsmetragesdanscourse:2026": {
   "enriched_at": "2026-12-11"
@@ -9070,7 +9094,7 @@
   "year": 2026
  },
  "rondecrime:1958": {
-  "enriched_at": "2026-12-21"
+  "enriched_at": "2026-12-24"
  },
  "room:2003": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/ay/jb/b5/xa/the-room-1200-1200-675-675-crop-000000.jpg?v=b2e17b62e4",
@@ -9097,7 +9121,7 @@
   "year": 2020
  },
  "rose:2026": {
-  "enriched_at": "2026-12-21"
+  "enriched_at": "2026-12-24"
  },
  "rosenevada:2025": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/p8/5h/ju/vb/xKeYArWgmP7oEyDxsz7aK9fETm-1200-1200-675-675-crop-000000.jpg?v=029e71e047",
@@ -9432,7 +9456,7 @@
   "year": 1995
  },
  "septiles72archivesmondeordinaire": {
-  "enriched_at": "2026-12-21"
+  "enriched_at": "2026-12-24"
  },
  "sevenpsychopaths": {
   "enriched_at": "2026-10-25"
@@ -9548,7 +9572,7 @@
   "year": 1940
  },
  "shopmainstreet": {
-  "enriched_at": "2026-12-21"
+  "enriched_at": "2026-12-24"
  },
  "sickling": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/2/7/0/0/5/5/270055-hammer-and-sickle-0-230-0-345-crop.jpg?v=3c792f0faf",
@@ -10261,7 +10285,7 @@
   "year": 2026
  },
  "transportfromparadise": {
-  "enriched_at": "2026-12-21"
+  "enriched_at": "2026-12-24"
  },
  "trumanshow:1998": {
   "enriched_at": "2026-12-16",
@@ -11137,13 +11161,9 @@
   "year": 2026
  },
  "youcanseeeverything:2026": {
-  "backdrop": "https://a.ltrbxd.com/resized/sm/upload/wr/rf/xg/hl/IMG_2387-1200-1200-675-675-crop-000000.jpg?v=cfa3502c10",
-  "enriched_at": "2026-12-03",
+  "enriched_at": "2026-12-24",
   "i18n_v": 1,
   "imdb_id": "tt45368240",
-  "letterboxd_rating": 4.62,
-  "letterboxd_url": "https://letterboxd.com/film/you-can-see-everything/",
-  "letterboxd_votes": 1285941,
   "tmdb_id": "1765072",
   "wikidata_id": "Q141336617",
   "year": 2026
