@@ -84,7 +84,7 @@
   "year": 1977
  },
  "2poucesenhautcarte": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "2poucesenhautcarte:1976": {
   "enriched_at": "2026-12-23",
@@ -2619,7 +2619,7 @@
   "year": 1997
  },
  "cyranobergerac": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "cyranobergerac:1990": {
   "enriched_at": "2026-12-28",
@@ -3528,11 +3528,9 @@
   "enriched_at": "2026-11-26"
  },
  "feuauloin": {
-  "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/4/8/9/5/2/0/1489520-a-fire-there-0-230-0-345-crop.jpg?v=b146a11a56",
-  "enriched_at": "2026-12-07",
+  "enriched_at": "2026-12-28",
   "i18n_v": 1,
   "imdb_id": "tt41111961",
-  "letterboxd_url": "https://letterboxd.com/film/a-fire-there/",
   "tmdb_id": "1620971",
   "wikidata_id": "Q138795776",
   "year": 2026
@@ -3959,13 +3957,9 @@
   "enriched_at": "2026-12-05"
  },
  "gandahar:1987": {
-  "backdrop": "https://a.ltrbxd.com/resized/sm/upload/xt/oe/nl/u0/gandahar-1200-1200-675-675-crop-000000.jpg?v=c3c0129a35",
-  "enriched_at": "2026-12-07",
+  "enriched_at": "2026-12-28",
   "i18n_v": 1,
   "imdb_id": "tt0095525",
-  "letterboxd_rating": 3.52,
-  "letterboxd_url": "https://letterboxd.com/film/gandahar/",
-  "letterboxd_votes": 14396,
   "tmdb_id": "22500",
   "wikidata_id": "Q944102",
   "year": 1988
@@ -5095,7 +5089,7 @@
   "enriched_at": "2026-10-06"
  },
  "infonieinachevee": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "infonieinachevee:1974": {
   "enriched_at": "2026-12-28"
@@ -6200,7 +6194,7 @@
   "enriched_at": "2026-11-16"
  },
  "licoricepizza": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "licoricepizza:2021": {
   "enriched_at": "2026-12-24",
@@ -6661,7 +6655,7 @@
   "enriched_at": "2026-12-26"
  },
  "marketalazarova": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "marketalazarova:1967": {
   "enriched_at": "2026-12-28",
@@ -9916,7 +9910,7 @@
   "year": 1953
  },
  "sunrisesongtwohumans": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "sunrisesongtwohumans:1927": {
   "enriched_at": "2026-12-23",
@@ -10213,7 +10207,7 @@
   "enriched_at": "2026-11-17"
  },
  "trainsetroitementsurveilles": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "trainsetroitementsurveilles:1966": {
   "enriched_at": "2026-12-23",
@@ -10701,7 +10695,7 @@
   "enriched_at": "2026-12-21"
  },
  "villageenchante:2016": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "villeneuveascensiondlegende:2026": {
   "enriched_at": "2026-12-28"
