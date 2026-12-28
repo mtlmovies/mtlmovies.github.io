@@ -538,7 +538,7 @@
   "year": 1930
  },
  "angrybirds3film": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "angrybirdsfilm3": {
   "enriched_at": "2026-12-26"
@@ -719,13 +719,13 @@
   "enriched_at": "2026-10-25"
  },
  "athimanoharam": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "athimanoharammalayalam": {
   "enriched_at": "2026-12-27"
  },
  "athimanoharammalayalamengsub": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "atwork:2026": {
   "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/3/0/9/5/5/9/tmdb/xzY5ZwVZSMMn111DhNcQs2M3J9Q-1200-1200-675-675-crop-000000.jpg?v=56a3b13153",
@@ -890,6 +890,9 @@
  },
  "avislandeveloaugrevent": {
   "enriched_at": "2026-10-21"
+ },
+ "avjaponlumieredautomne": {
+  "enriched_at": "2026-12-28"
  },
  "avrevedafrique": {
   "enriched_at": "2026-09-30"
@@ -1864,7 +1867,7 @@
   "enriched_at": "2026-12-17"
  },
  "cameronwinteratcarnegiehall:2026": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "canneslions2026internationalfestivalcreativity:2026": {
   "enriched_at": "2026-12-23"
@@ -2240,7 +2243,7 @@
   "enriched_at": "2026-11-05"
  },
  "cinemaparadisocoupscoeurequipe:1988": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "cinemaparadisostaffpicks:1988": {
   "enriched_at": "2026-12-05"
@@ -2618,17 +2621,25 @@
  "cyranobergerac": {
   "enriched_at": "2026-12-25"
  },
+ "cyranobergerac:1990": {
+  "enriched_at": "2026-12-28",
+  "i18n_v": 1,
+  "imdb_id": "tt0099334",
+  "tmdb_id": "11673",
+  "wikidata_id": "Q128982",
+  "year": 1990
+ },
  "dadatelugu": {
   "enriched_at": "2026-12-23"
  },
  "dameblanche:2026": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "danemarkilesferoeroyaumebonheur": {
   "enriched_at": "2026-12-08"
  },
  "danemarkilesferoeroyaumebonheuraventuriersvoyageurs": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "danielfieryfurnace": {
   "enriched_at": "2026-10-07"
@@ -2752,7 +2763,7 @@
   "enriched_at": "2026-12-15"
  },
  "deer:2026": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "delivrenousmal": {
   "enriched_at": "2026-11-17"
@@ -2770,6 +2781,14 @@
  },
  "derive": {
   "enriched_at": "2026-12-26"
+ },
+ "derive:1964": {
+  "enriched_at": "2026-12-28",
+  "i18n_v": 1,
+  "imdb_id": "tt0315869",
+  "tmdb_id": "272060",
+  "wikidata_id": "Q3208487",
+  "year": 1964
  },
  "dernierpickpocketnewyork": {
   "enriched_at": "2026-11-18"
@@ -3082,7 +3101,7 @@
   "enriched_at": "2026-11-17"
  },
  "dunepremierepartie:2021": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "dunetroisiemepartie:2026": {
   "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/0/5/7/4/6/1/tmdb/fgISFNlz8ZBplHa5cNXDsPe6VYK-1200-1200-675-675-crop-000000.jpg?v=36c20f30db",
@@ -3473,7 +3492,7 @@
   "enriched_at": "2026-10-14"
  },
  "festivalpleinecransoireedouverture": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "festivalsatellitesprogram1:2026": {
   "enriched_at": "2026-09-24"
@@ -3527,7 +3546,7 @@
   "year": 2026
  },
  "fforfake": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "filfilmcorset:2026": {
   "enriched_at": "2026-12-19"
@@ -3574,7 +3593,7 @@
   "enriched_at": "2026-12-19"
  },
  "fillesroy:1962": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "filmlegojourneefamiliale": {
   "enriched_at": "2026-11-14"
@@ -3829,7 +3848,7 @@
   "enriched_at": "2026-12-05"
  },
  "franchirseuilthroughthreshold": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "francoise:2026": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/3/6/0/3/7/6/1360376-francoise-2026-0-230-0-345-crop.jpg?v=977cb6f189",
@@ -4953,7 +4972,7 @@
   "year": 1983
  },
  "hungergamesleversoleilsurmoisson": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "hungergamessunrisereaping": {
   "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/1/8/2/6/9/2/tmdb/5h9vKBzB6iOde9k6rGpLJ4hyIdm-1200-1200-675-675-crop-000000.jpg?v=530ad16b20",
@@ -4991,7 +5010,7 @@
   "enriched_at": "2026-11-12"
  },
  "ilpaesevillage": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "ilylongtempsquejetaime": {
   "enriched_at": "2026-12-15"
@@ -5042,7 +5061,7 @@
   "enriched_at": "2026-12-27"
  },
  "indemysteresgange": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "influencerproject": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/5/1/7/5/9/4/1517594-the-influencer-project-0-230-0-345-crop.jpg?v=0e25ee66fe",
@@ -5079,7 +5098,7 @@
   "enriched_at": "2026-12-25"
  },
  "infonieinachevee:1974": {
-  "enriched_at": "2026-12-24"
+  "enriched_at": "2026-12-28"
  },
  "inherentvice": {
   "enriched_at": "2026-12-21"
@@ -5318,7 +5337,7 @@
   "year": 2025
  },
  "intimatelighting": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "inuguiniq:2026": {
   "enriched_at": "2026-12-26"
@@ -5698,13 +5717,9 @@
   "year": 1976
  },
  "journaldfemmechambre:2026": {
-  "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/3/4/9/9/2/4/tmdb/m1kCODE9BjIxN7xnP3qVJp9Yceu-1200-1200-675-675-crop-000000.jpg?v=239bf18fda",
-  "enriched_at": "2026-12-07",
+  "enriched_at": "2026-12-28",
   "i18n_v": 1,
   "imdb_id": "tt38785098",
-  "letterboxd_rating": 3.69,
-  "letterboxd_url": "https://letterboxd.com/film/the-diary-of-a-chambermaid-2026/",
-  "letterboxd_votes": 5615,
   "tmdb_id": "1472813",
   "wikidata_id": "Q139377859",
   "year": 2026
@@ -5872,7 +5887,7 @@
   "enriched_at": "2026-12-27"
  },
  "kinghindi": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "klarasoleil": {
   "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/7/7/2/2/4/2/tmdb/wxggaclXGNdO0U8u8zd8Vn0A5lV-1200-1200-675-675-crop-000000.jpg?v=57f4dd0791",
@@ -6196,13 +6211,9 @@
   "year": 2021
  },
  "lifejorgeluisborges:2026": {
-  "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/6/0/2/6/2/5/tmdb/njAKIRAbuteJmFR4Spi4eZreIpF-1200-1200-675-675-crop-000000.jpg?v=f46c18ad7f",
-  "enriched_at": "2026-12-07",
+  "enriched_at": "2026-12-28",
   "i18n_v": 1,
   "imdb_id": "tt43704443",
-  "letterboxd_rating": 3.98,
-  "letterboxd_url": "https://letterboxd.com/film/life-of-jorge-luis-borges/",
-  "letterboxd_votes": 1193,
   "tmdb_id": "1736494",
   "wikidata_id": "Q142345216",
   "year": null
@@ -6292,7 +6303,7 @@
   "enriched_at": "2026-10-27"
  },
  "lovesblonde": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "luisa:2025": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/3/7/3/9/6/1/1373961-luisa-2025-1-0-230-0-345-crop.jpg?v=97c1290d42",
@@ -6652,6 +6663,14 @@
  "marketalazarova": {
   "enriched_at": "2026-12-25"
  },
+ "marketalazarova:1967": {
+  "enriched_at": "2026-12-28",
+  "i18n_v": 1,
+  "imdb_id": "tt0063278",
+  "tmdb_id": "25904",
+  "wikidata_id": "Q614960",
+  "year": 1967
+ },
  "marquercongo:2026": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/6/0/9/3/5/1/1609351-goal-striking-congo-0-230-0-345-crop.jpg?v=a943cdb00e",
   "enriched_at": "2026-11-21",
@@ -6810,7 +6829,7 @@
   "year": 1969
  },
  "mesdamesmessieursbrianmulroney:2026": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "messylegends:2025": {
   "enriched_at": "2026-11-28"
@@ -6848,7 +6867,7 @@
   "enriched_at": "2026-10-30"
  },
  "minotaur:2026": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "minotaure:2026": {
   "enriched_at": "2026-12-26"
@@ -7576,7 +7595,7 @@
   "year": 2026
  },
  "ombiliclimbeslimbo:2026": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "omchapter1udhirambloodwood": {
   "enriched_at": "2026-11-30"
@@ -7894,7 +7913,7 @@
   "year": 1976
  },
  "partagesensiblepartitionperceptible:2026": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "parthasard": {
   "enriched_at": "2026-10-04"
@@ -7977,7 +7996,7 @@
   "enriched_at": "2026-12-21"
  },
  "patrie:2026": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "paulinejulienfemmepays:2026": {
   "enriched_at": "2026-12-23",
@@ -8483,7 +8502,7 @@
   "year": 2020
  },
  "preludefuguesgrivebois": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "preludefuguesgrivebois:2026": {
   "enriched_at": "2026-12-14"
@@ -8583,7 +8602,7 @@
   "enriched_at": "2026-12-11"
  },
  "qcc33jetuilelle:1974": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "qcc34birdcage:1996": {
   "enriched_at": "2026-12-26"
@@ -9173,7 +9192,7 @@
   "year": 2025
  },
  "ruinescirculairescircularruins:2026": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "runner": {
   "enriched_at": "2026-10-21"
@@ -9497,7 +9516,7 @@
   "enriched_at": "2026-11-22"
  },
  "shaunsheepbeastmossybottom": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "shaunsheepbeastmossybottom:2026": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/cr/ee/15/i9/rn7vuYXYM3cCCcgxW2d6fcV8Weh-1200-1200-675-675-crop-000000.jpg?v=cb5d8fde94",
@@ -9734,13 +9753,9 @@
   "year": 2025
  },
  "soudain:2026": {
-  "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/3/5/3/4/0/3/tmdb/rQEfTB65F71Y2yIlAzv3GJ3m7Rz-1200-1200-675-675-crop-000000.jpg?v=5fd7fb8067",
-  "enriched_at": "2026-12-07",
+  "enriched_at": "2026-12-28",
   "i18n_v": 1,
   "imdb_id": "tt36834996",
-  "letterboxd_rating": 4.23,
-  "letterboxd_url": "https://letterboxd.com/film/all-of-a-sudden-2026/",
-  "letterboxd_votes": 42904,
   "tmdb_id": "1476614",
   "wikidata_id": "Q137946980",
   "year": 2026
@@ -9801,7 +9816,7 @@
   "year": 1995
  },
  "spidermanbrandnewbrandnewday": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "spidermanbrandnewday": {
   "enriched_at": "2026-12-03"
@@ -10014,7 +10029,7 @@
   "enriched_at": "2026-12-26"
  },
  "tantquilyauraglace:2026": {
-  "enriched_at": "2026-12-23"
+  "enriched_at": "2026-12-28"
  },
  "tasio": {
   "enriched_at": "2026-10-22"
@@ -10052,6 +10067,14 @@
   "i18n_v": 1,
   "imdb_id": "tt0073793",
   "letterboxd_url": "https://letterboxd.com/film/before-the-time-comes/",
+  "tmdb_id": "392447",
+  "wikidata_id": "Q106958043",
+  "year": null
+ },
+ "tempsavant:1975": {
+  "enriched_at": "2026-12-28",
+  "i18n_v": 1,
+  "imdb_id": "tt0073793",
   "tmdb_id": "392447",
   "wikidata_id": "Q106958043",
   "year": null
@@ -10681,7 +10704,7 @@
   "enriched_at": "2026-12-25"
  },
  "villeneuveascensiondlegende:2026": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "villeneuveriselegend": {
   "backdrop": "https://a.ltrbxd.com/resized/film-poster/1/1/3/0/8/9/8/1130898-villeneuve-the-rise-of-a-champion-0-230-0-345-crop.jpg?v=b60386e3f6",
@@ -10998,13 +11021,9 @@
   "year": 2025
  },
  "whichanniegivesitthoseones:1989": {
-  "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/3/0/0/7/5/1/tmdb/wAGZuwqS8NVMVaW6fz3PB5TJjv2-1200-1200-675-675-crop-000000.jpg?v=4dbd887130",
-  "enriched_at": "2026-12-07",
+  "enriched_at": "2026-12-28",
   "i18n_v": 1,
   "imdb_id": "tt0233926",
-  "letterboxd_rating": 3.87,
-  "letterboxd_url": "https://letterboxd.com/film/in-which-annie-gives-it-those-ones/",
-  "letterboxd_votes": 2442,
   "tmdb_id": "364875",
   "wikidata_id": "Q10969641",
   "year": 1989
@@ -11041,7 +11060,7 @@
   "year": 2026
  },
  "wildwood": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "wildwoodcontreemalefique": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/kz/x8/8m/qv/wildwood-1200-1200-675-675-crop-000000.jpg?v=0ba3318d2e",
@@ -11081,6 +11100,14 @@
  },
  "wolfhouse": {
   "enriched_at": "2026-12-26"
+ },
+ "wolfhouse:2018": {
+  "enriched_at": "2026-12-28",
+  "i18n_v": 1,
+  "imdb_id": "tt8173728",
+  "tmdb_id": "499537",
+  "wikidata_id": "Q56307570",
+  "year": 2018
  },
  "wrong:2012": {
   "backdrop": "https://a.ltrbxd.com/resized/sm/upload/0c/ie/fz/9l/wrong-1200-1200-675-675-crop-000000.jpg?v=648ff8ca5f",
@@ -11189,7 +11216,7 @@
   "enriched_at": "2026-12-22"
  },
  "zeroadbirthchrist": {
-  "enriched_at": "2026-12-25"
+  "enriched_at": "2026-12-28"
  },
  "zeroadbirthchristspecialeventpricing": {
   "enriched_at": "2026-12-23"
