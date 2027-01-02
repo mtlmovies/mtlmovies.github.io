@@ -1,9 +1,9 @@
 {
- "generated_at": "2027-01-02T16:04:21+00:00",
+ "generated_at": "2027-01-02T16:51:51+00:00",
  "counts": {
   "movies": 200,
   "venues": 26,
-  "showtimes": 5913
+  "showtimes": 5868
  },
  "sources": [
   {
@@ -11,49 +11,49 @@
    "ok": true,
    "screenings": 309,
    "venues": 3,
-   "seconds": 26.9
+   "seconds": 27.4
   },
   {
    "source": "cinemamoderne",
    "ok": true,
    "screenings": 43,
    "venues": 1,
-   "seconds": 34.6
+   "seconds": 34.1
   },
   {
    "source": "ticketacces",
    "ok": true,
    "screenings": 57,
    "venues": 2,
-   "seconds": 28.7
+   "seconds": 27.8
   },
   {
    "source": "cineplex",
    "ok": true,
-   "screenings": 3297,
+   "screenings": 3252,
    "venues": 11,
-   "seconds": 54.6
+   "seconds": 51.0
   },
   {
    "source": "cinestarz",
    "ok": true,
    "screenings": 2036,
    "venues": 7,
-   "seconds": 14.3
+   "seconds": 14.1
   },
   {
    "source": "guzzo",
    "ok": true,
    "screenings": 0,
    "venues": 1,
-   "seconds": 2.0
+   "seconds": 1.4
   },
   {
    "source": "cinematheque",
    "ok": true,
    "screenings": 171,
    "venues": 1,
-   "seconds": 101.4
+   "seconds": 101.5
   },
   {
    "source": "outremont",
@@ -61,7 +61,7 @@
    "screenings": 0,
    "venues": 0,
    "error": "RuntimeError: 6 cinema events listed, none with a start time. Their programme publishes dates only, and the start times are held in a Tuxedo box office with no publicly readable source (Firebase RTDB denies every path even to an anonymous session; Firestore is disabled; no sitemap or feed).",
-   "seconds": 3.9
+   "seconds": 3.6
   }
  ]
 }
